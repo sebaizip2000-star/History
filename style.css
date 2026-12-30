@@ -204,3 +204,7 @@ textarea{width:100%;min-height:84px;padding:10px 12px;border:1.5px solid var(--l
 #top nav a,#top .home{white-space:nowrap}#top nav .lg{margin-left:.28em}#nav-checklist .lg{margin-left:0!important}@media(max-width:1240px){#nav-emergency .lg{display:none}}.sec>.tlink{margin:12px 0 0}
 .onphone{display:none}.onwide .dg{max-width:720px}@media(max-width:560px){.onwide{display:none}.onphone{display:block}.bars>div{grid-template-columns:minmax(0,1fr);gap:4px;padding:6px 0}}
 .swipe{display:none}@media(max-width:560px){.swipe{display:block;font-size:14px;color:var(--soft);margin:6px 0 0!important}}.tight .dg{max-width:620px!important}
+/* the same menu spacing on all five subject sites */
+#top nav{gap:0 14px}#top nav a{flex:none}@media(max-width:860px){#top nav{overflow-x:auto;min-width:0}}
+@media(min-width:1101px){#top nav{font-size:16px}}
+.heart .game{margin-top:10px}.game a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
