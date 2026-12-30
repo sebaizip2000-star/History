@@ -34,10 +34,10 @@ In 1913 **Henry Ford** brought in the moving **assembly line** at his factory in
 1925 | 290 | $290
 > **In an essay:** the price fell by about two-thirds while wages rose. That is why the car spread so fast. By 1929 there were about 23 million cars, or one for every five Americans.
 >>
-The car industry mattered because it **created work in other industries**. It used about 75% of American glass and 80% of its rubber. It needed roads, petrol stations, hotels and diners. It also let people live in **suburbs** and travel to work.
+The car industry mattered because it **created work in other industries**. It used about 75% of American glass† and 80% of its rubber†. It needed roads, petrol stations, hotels and diners. It also let people live in **suburbs** and travel to work.
 ### How people paid
 @chain **Mass production** makes goods cheap > **Advertising** makes people want them > **Hire purchase** lets them buy now and pay later > **More sales** mean more jobs and profit > Firms make even more
-- **Advertising** was everywhere: billboards, magazines, radio and cinema. By 1929 firms were spending about $2,600 million on it.
+- **Advertising** was everywhere: billboards, magazines, radio and cinema. By 1929 firms were spending about $2,600 million† on it.
 - **Hire purchase** meant paying in small instalments. About 8 in 10 radios and 6 in 10 cars were bought this way.
 - **Mail-order catalogues** and chain stores brought the goods to everyone.
 ### The stock market
@@ -51,8 +51,8 @@ If an extract says that one thing caused the boom, look for how the causes **lin
 ### Farming
 @chain **War:** Europe buys American food, so farmers borrow to grow more > **After 1918:** Europe grows its own again, and Canada competes > **New machines** such as combine harvesters produce even more > **Too much food**, so prices fall > Farmers cannot repay their loans and are **evicted**
 | Evidence | Figure |
-| Total farm income | $22,000 million in 1919, down to $13,000 million in 1928 |
-| Farmers who lost their farms in 1924 | About 600,000 |
+| Total farm income | $22,000 million† in 1919, down to $13,000 million† in 1928 |
+| Farmers who lost their farms in 1924 | About 600,000† |
 | Americans living on farms | More than 1 in 5 |
 Prohibition made things worse, because less barley was needed for beer. High tariffs hurt too: when other countries put up their own tariffs, farmers could not sell abroad.
 ### Older industries
@@ -65,11 +65,11 @@ Prohibition made things worse, because less barley was needed for beer. High tar
 - **Black Americans** in the South, most of whom were poor sharecroppers
 - **New immigrants**, who took the lowest-paid jobs
 - **Native Americans**, many of them on poor land in reservations
-About **60% of families** earned under $2,000 a year, which was thought to be the least a family needed. The richest 5% had about a third of all income.
+About **60% of families** earned under $2,000 a year, which was thought to be the least a family needed. The richest 5% had about a third of all income†.
 !!! How to answer: features of farming in the 1920s
 M. Name the feature: **overproduction**
 M. Add a detail: new machines and lower demand from Europe caused prices to fall
-M. Do the same for a second feature, such as **evictions** (600,000 farmers in 1924)
+M. Do the same for a second feature, such as **evictions** (600,000 farmers† in 1924)
 @src m2-24
 !!!
 @timeline usa Open the USA timeline

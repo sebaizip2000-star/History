@@ -1,7 +1,7 @@
 topic('ruhr',{lead:'1923: the year when Germany lost its richest region and its money.',learn:`
 ## occupation | The Ruhr | G1.5
 # The occupation of the Ruhr, January 1923
-The **Ruhr** was Germany’s industrial heartland. It held around **80%** of the country’s coal, iron and steel. At the end of 1922 Germany fell behind with its reparations. France needed the money to pay its own debts, so on **11 January 1923** about **60,000 French and Belgian troops** marched in to take goods instead.
+The **Ruhr** was Germany’s industrial heartland. It held around **80%**† of the country’s coal, iron and steel. At the end of 1922 Germany fell behind with its reparations. France needed the money to pay its own debts, so on **11 January 1923** about **60,000 French and Belgian troops** marched in to take goods instead.
 @chain Germany misses payments, end of 1922 > French and Belgian troops enter the Ruhr > The government orders **passive resistance** > Workers strike, and the state pays them > The government **prints money** to do it > **Hyperinflation**
 ### Passive resistance
 The army was limited to 100,000 men, so Germany could not fight. Instead, workers were told not to co-operate. They went on strike, and some sabotaged machines. The French arrested people, brought in their own workers and expelled around **150,000** Germans. More than 100 people were killed.
@@ -53,7 +53,7 @@ M. **Strong judgement:** hyperinflation came only in **1923**, and it was itself
 # The Ruhr
 - Occupied on [[11 January 1923]] by about [[60,000]] French and Belgian troops.
 - Why: Germany had [[missed reparations payments]].
-- The Ruhr had about [[80%]] of Germany’s coal, iron and steel.
+- The Ruhr had about [[80%]]† of Germany’s coal, iron and steel.
 - German response: [[passive resistance]].
 # Hyperinflation
 - Key idea: [[more money chasing fewer goods]].

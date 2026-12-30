@@ -4,7 +4,7 @@ topic('mao-economy',{lead:'Land for the peasants, then land for the state, and a
 In 1949 China was exhausted by war. Over 80% of people were peasants, and many rented land or had none. The CCP moved in **four stages**, and each one gave the state more control.
 @steps From landlords to collectives | State control
 1950–52 | **Agrarian Reform Law** (June 1950). Land is taken from landlords and given to peasants | 3
-1951–52 | **Mutual Aid Teams.** About ten families share tools, animals and work. 40% of peasants join by 1952 | 4
+1951–52 | **Mutual Aid Teams.** About ten families share tools, animals and work. 40% of peasants† join by 1952 | 4
 1953–55 | **Co-operatives.** Thirty to fifty families join their land together and are paid rent for it | 7
 1955–56 | **Collectives.** Two to three hundred families. No rent, and nobody owns land | 10
 >>
@@ -41,7 +41,7 @@ Grain | 119 | ×1.2
 > **In an essay:** steel went from 1.35 to 5.35 million tonnes, but grain only from 164 to 195. That gap is the key point. Industry raced ahead, but farming could not feed the growing cities. That is why Mao tried the [Great Leap Forward](#great-leap-learn).
 >>
 - By 1956 private firms had been taken over by the state.
-- The number of people in cities rose from about 57 million in 1949 to about 100 million in 1957.
+- The number of people in cities rose from about 57 million in 1949† to about 100 million in 1957†.
 - But there were few **consumer goods**, housing was crowded and quality was often poor.
 !!! How to answer: “How far did industry change, 1949–76?”
 M. **Big change:** steel output rose about four times in 1952–57, and the state owned everything by 1956

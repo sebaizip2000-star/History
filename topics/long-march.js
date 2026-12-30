@@ -121,7 +121,7 @@ M. Do not forget that this was also a result of the **GMD’s failures**.
 + Shanghai Massacres, 1927 (own point) | against | It forced the CCP out of the cities, so Mao turned to the peasants.
 + Battle of Huai-Hai, 1948–49 (own point) | against | It destroyed Chiang’s main army and led directly to victory.
 J. The Long March made growth **possible**, because without it there would have been no party. But the war with Japan made the CCP **powerful**, so that was the more important turning point.
-(a) The Long March was important because the CCP would have been destroyed without it. In October 1934 it was surrounded by about 700,000 GMD troops. The march also gave it new leadership, as Mao replaced leaders who had followed Soviet advice, and his policy of working with the peasants was later the key to victory. However, only about 10,000 people reached Shaanxi. In 1935 the CCP was weaker than it had been for years. This suggests that it was a turning point in survival and leadership, but not yet in power.
+(a) The Long March was important because the CCP would have been destroyed without it. In October 1934 it was surrounded by about 700,000† GMD troops. The march also gave it new leadership, as Mao replaced leaders who had followed Soviet advice, and his policy of working with the peasants was later the key to victory. However, only about 10,000 people reached Shaanxi. In 1935 the CCP was weaker than it had been for years. This suggests that it was a turning point in survival and leadership, but not yet in power.
 - What “turning point” means: things were different **afterwards**
 - Events from across 1921–49
 - Membership figures

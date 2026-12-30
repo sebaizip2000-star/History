@@ -20,12 +20,12 @@ Nov 1958 | Khrushchev gives the West **six months** to leave Berlin. | 6
 May 1960 | The **U2 incident** wrecks the Paris Summit. | 6
 June 1961 | At **Vienna**, Khrushchev repeats the ultimatum. He thinks Kennedy is young and weak after the Bay of Pigs. | 7
 July 1961 | Kennedy raises military spending by over $3,000 million and calls up reserves. More East Germans leave. | 8
-13 Aug 1961 | Nearly 2,000 people a day are leaving. The border is **closed overnight**. | 9
+13 Aug 1961 | Nearly 2,000† people a day are leaving. The border is **closed overnight**. | 9
 Oct 1961 | US and Soviet tanks face each other at **Checkpoint Charlie** for about 18 hours. | 10
 1962 on | Berlin is quieter. The refugee problem is over. | 5
 >>
 !!! “The main reason for the Berlin crisis in the 1960s was the refugee problem.” How far do you agree?
-M. **For:** 3 million had left, and nearly 2,000 a day by August 1961. It was wrecking East Germany’s economy
+M. **For:** 3 million had left, and nearly 2,000† a day by August 1961. It was wrecking East Germany’s economy
 M. **Against:** the **U2 incident** ended any chance of talks
 M. **Against:** Khrushchev **misjudged Kennedy** at Vienna, and both raised spending
 M. **Judge:** the refugees were the root cause. The others explain why it could not be settled by talking.
@@ -117,12 +117,12 @@ M. **Judge:** use time. Tension rose for a few months, then fell for good **in B
 # 16 | Why the Wall was built @W4.2
 (q) “The main reason for the building of the Berlin Wall was the refugee problem.” How far do you agree? Explain your answer.
 * the refugee problem; the Vienna Summit
-+ Refugees | for | About 3 million people left in 1949–61, many of them skilled. By August 1961 it was nearly 2,000 a day.
++ Refugees | for | About 3 million people left in 1949–61, many of them skilled. By August 1961 it was nearly 2,000† a day.
 + Vienna Summit | against | Khrushchev thought that Kennedy was weak and repeated his ultimatum. The threats made more people leave.
 + U2 incident (own point) | against | It wrecked the Paris Summit in 1960, so the problem could not be settled by talks.
 + Pressure from Ulbricht (own point) | against | East Germany’s leader kept asking Khrushchev to close the border.
 J. The refugee problem was the main reason. The other events made the crisis **worse** or blocked a solution, but the Wall was designed to do one thing: keep people in.
-(a) The refugee problem was the main reason, because it threatened East Germany’s survival. Between 1949 and 1961 about 3 million people left, roughly a sixth of the population. Many were doctors, engineers and other skilled workers, so the economy could not grow. It was also embarrassing for Khrushchev, who claimed that Communism was the better system. The link to the Wall is direct: it was built in August 1961, when the number leaving reached nearly 2,000 a day, and once it was up the flow stopped.
+(a) The refugee problem was the main reason, because it threatened East Germany’s survival. Between 1949 and 1961 about 3 million people left, roughly a sixth of the population. Many were doctors, engineers and other skilled workers, so the economy could not grow. It was also embarrassing for Khrushchev, who claimed that Communism was the better system. The link to the Wall is direct: it was built in August 1961, when the number leaving reached nearly 2,000† a day, and once it was up the flow stopped.
 - Why the refugees **mattered**, not only how many there were
 - How other events made the problem worse
 - A third reason

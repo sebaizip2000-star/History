@@ -39,8 +39,8 @@ Palmer’s men, with the young **J. Edgar Hoover** in charge of files, broke int
 ### Sacco and Vanzetti
 Two Italian anarchists were arrested in May 1920 for a robbery in which two men were killed.
 @versus Evidence against them | Reasons to think it was unfair
-Both had guns when they were arrested | 107 people said that they were somewhere else
-61 witnesses said that they had seen them | Many were Italian, so the jury did not trust them
+Both had guns when they were arrested | Many witnesses said that they were somewhere else
+Several witnesses said that they had seen them | Many of these witnesses were Italian, so the jury did not trust them
 They told lies to the police | The judge, **Webster Thayer**, was heard insulting them
 Tests linked the bullet to Sacco’s gun | In 1925 another man confessed to the crime
 >>

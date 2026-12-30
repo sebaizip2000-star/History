@@ -23,7 +23,7 @@ events:`
 * 1934.79 | 16 Oct 1934 | The Long March begins | order | long-march | The Fifth Extermination Campaign had surrounded Jiangxi. | Over 80,000 Communists broke out. | Half were lost at the Xiang River within weeks.
 * 1935.04 | Jan 1935 | The Zunyi Conference | lead | long-march | Earlier leaders were blamed for heavy losses. | Mao became one of the main leaders. | He changed the tactics, and he led the CCP from then on.
 1935.41 | 29 May 1935 | Crossing the Luding Bridge | order | long-march | The GMD was close behind. | A small group crossed under fire on chains with the planks removed. | It became a famous story of Communist heroism, though some details are doubted.
-* 1935.8 | 20 Oct 1935 | The Long March ends | order | long-march | They had found a base far from the GMD. | About 8,000 to 10,000 reached Shaanxi. | It was a military disaster, but a triumph of propaganda.
+* 1935.8 | 19 Oct 1935 | The Long March ends | order | long-march | They had found a base far from the GMD. | About 8,000 to 10,000 reached Shaanxi. | It was a military disaster, but a triumph of propaganda.
 * 1936.95 | 12 Dec 1936 | The Xi’an Incident | order | long-march | Generals wanted Chiang to fight Japan. | Zhang Xueliang kidnapped him until he agreed. | The Second United Front followed in 1937.
 * 1937.52 | 7 July 1937 | War with Japan | foreign | long-march | Japan wanted to control China. | Fighting broke out near Beijing, at the Marco Polo Bridge. | Japan took the main cities, and the GMD moved to Chongqing.
 1937.95 | Dec 1937 | The Nanjing Massacre | foreign | long-march | Japanese troops took the capital. | They murdered up to 300,000 people. | Hatred of Japan grew, and the GMD looked unable to protect its people.
@@ -174,12 +174,12 @@ Distance | CCP claim: nearly **8,000 miles**. Many textbooks say **6,000** | It 
 # War and Civil War | order
 Killed at Nanjing, 1937–38 | Up to **300,000** | It shows how brutal Japan’s occupation was
 CCP members | **40,000** in 1937, **1.2 million** in 1945 | War with Japan made the CCP strong
-Troops in mid-1946 | GMD **4.3 million**, CCP **1.2 million** (textbook figure) | Numbers alone do not explain who won
+Troops in mid-1946 | GMD **4.3 million**, CCP **1.2 million** | Numbers alone do not explain who won
 American aid to the GMD, 1945–49 | About **$2,000 million** | Chiang wasted a big advantage
 GMD losses at Huai-Hai | About **500,000**, mostly captured | It was the decisive battle
 # Farming under Mao | money
 Peasants who gained land, 1950–52 | About **300 million** | The CCP kept its promise and won support
-Peasants in Mutual Aid Teams by 1952 | About **40%** (textbook figure) | Change was gradual at first
+Peasants in Mutual Aid Teams by 1952 | About **40%**† | Change was gradual at first
 Peasant families in collectives by the end of 1956 | Over **90%** | Private farming was finished
 Grain harvest | **200 million** tonnes in 1958, **144 million** in 1960 | The Great Leap ruined farming
 Deaths in the famine, 1959–61 | **30 to 45 million** (some mark schemes say 50) | It was the worst famine in history
@@ -187,10 +187,10 @@ Deaths in the famine, 1959–61 | **30 to 45 million** (some mark schemes say 50
 Steel output | **1.35 million** tonnes in 1952, **5.35 million** in 1957 | The first Five-Year Plan worked for heavy industry
 Coal output | **66 million** tonnes in 1952, **131 million** in 1957 | It almost doubled in five years
 Soviet experts in China in the 1950s | About **10,000** | China depended on Soviet help
-Backyard furnaces, 1958 | About **600,000** (textbook figure) | Huge effort was wasted on useless steel
+Backyard furnaces, 1958 | About **600,000**† | Huge effort was wasted on useless steel
 People in communes by the end of 1958 | About **700 million** | Mao could reorganise the whole country in months
 # Society under Mao | people
-Women in the workforce | About **8%** in 1949, **30%** in the 1960s (textbook figures) | Women’s lives changed through work
+Women in the workforce | About **8%** in 1949, **30%** in the 1960s† | Women’s lives changed through work
 Punished after the Hundred Flowers | About **500,000** | People learned to stay silent
 Red Guards at the 1966 rallies | About **11 million** | It shows the power of the cult of Mao
 Young people sent to the countryside, 1968–76 | About **16 million** | A generation lost its education

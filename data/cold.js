@@ -81,7 +81,7 @@ why He took control of Eastern Europe and blockaded Berlin. The West saw expansi
 1943.0-1953.18 | Soviet leader
 # Nikita Khrushchev | east | 1894–1971 | Soviet leader, 1953–64 | fifties
 why He talked of peaceful co-existence, but crushed Hungary, built the Wall and sent missiles to Cuba.
-extra He once called Berlin a “bone in my throat”.
+extra He is reported to have said that when he wanted the West to scream, he squeezed on Berlin.
 1953.7-1964.79 | Soviet leader
 # Leonid Brezhnev | talk | 1906–1982 | Soviet leader from 1964 | prague
 why He crushed the Prague Spring, and then signed SALT I. That makes him useful on both sides of an argument.
@@ -138,7 +138,7 @@ Hungarians killed | About **2,500 to 3,000**, though older books say 20,000 | Pe
 Hungarians who fled | About **200,000** | People had lost hope of change
 # Berlin, 1958–63 | berlin
 People who left East Germany, 1949–61 | About **3 million** | Communism was failing to keep its own people
-People leaving each day, Aug 1961 | Nearly **2,000** (textbook figure) | Khrushchev had to act quickly
+People leaving each day, Aug 1961 | Nearly **2,000**† | Khrushchev had to act quickly
 Killed at the Berlin Wall, 1961–89 | About **140** | The Wall became a symbol of oppression
 # Cuba | world
 Distance from Cuba to the USA | **90 miles** | The USA felt directly threatened

@@ -3,7 +3,7 @@ topic('hungary',{lead:'In 1956 Hungarians tried to break free. The Soviet answer
 # Hungary under Rákosi
 From 1949 Hungary was run by **Mátyás Rákosi**, who called himself “Stalin’s best pupil”.
 | Problem | Detail |
-| **Terror** | The secret police, the **ÁVH**, arrested hundreds of thousands of people. About 2,000 were executed |
+| **Terror** | The secret police, the **ÁVH**, arrested hundreds of thousands of people. About 2,000 were executed† |
 | **Poverty** | Food and goods were sent to the USSR, and living standards fell |
 | **No freedom** | Schools, newspapers and the Church were controlled. Cardinal Mindszenty was jailed for life |
 | **Russian control** | Street names and signs were changed, and Soviet troops stayed |

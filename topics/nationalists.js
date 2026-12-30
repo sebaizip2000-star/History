@@ -47,7 +47,7 @@ The United Front was over. The CCP lost most of its members and had to leave the
 Mao and Zhu De built a base in **Jiangxi**, where they gave land to peasants. Chiang tried to destroy it five times.
 | Campaign | Result |
 | **First to fourth**, 1930–33 | Failed. The Red Army let the enemy come in, then attacked with **guerrilla tactics** |
-| **Fifth**, 1933–34 | From 500,000 to a million troops (textbooks often say **700,000**), advised by the German general von Seeckt, moved slowly and built **blockhouses**. The CCP was surrounded |
+| **Fifth**, 1933–34 | From 500,000 to a million troops (textbooks often say **700,000**†), advised by the German general von Seeckt, moved slowly and built **blockhouses**. The CCP was surrounded |
 The fifth campaign forced the Communists to escape on the [Long March](#long-march-learn).
 !!! How to use this in a question on Chiang’s mistakes
 M. He came **close** to destroying the CCP twice, in 1927 and in 1934
@@ -70,7 +70,7 @@ M. **Judge:** it made sense as a military plan, but it cost him the support of p
 - Shanghai Massacres: [[12 April 1927]], helped by the [[Green Gang]].
 # Extermination
 - Number of campaigns: [[five]], 1930–34.
-- New tactic in the fifth: [[blockhouses]], with [[700,000]] troops.
+- New tactic in the fifth: [[blockhouses]], with [[700,000]]† troops.
 `,quiz:`
 ? What were Sun Yat-sen’s Three Principles? @C1.5
 = Nationalism, democracy and the people’s livelihood

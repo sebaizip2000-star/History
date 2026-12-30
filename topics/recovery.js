@@ -16,7 +16,7 @@ This circle worked well, but it depended on **one country**. If the USA stopped 
 ### How strong was the recovery?
 @versus Real progress | Weak spots
 Industry was back to its 1913 level by 1928 | It relied on **short-term US loans**
-Exports rose by **40%** between 1925 and 1929 | There were still **1.3 million** unemployed in 1929
+Exports rose by over **40%** between 1925 and 1929 | There were still **1.3 million** unemployed in 1929
 Wages rose and new homes were built | Farmers were poor, as world food prices fell
 No putsches between 1924 and 1929 | Coalitions still changed often
 Nazis won only 12 seats in 1928 | Savers never got their money back
@@ -33,7 +33,7 @@ Not everybody was pleased. Nationalists hated Locarno, because it accepted the l
 !!! “The main reason for recovery in 1924–29 was US loans.” How far do you agree?
 M. **For:** loans rebuilt industry, paid reparations and brought back trust
 M. **Against:** the Rentenmark came **first**, and without it nobody would have lent to Germany
-M. **Against:** Locarno and the League restored confidence, and exports rose by 40%
+M. **Against:** Locarno and the League restored confidence, and exports rose by over 40%
 M. **Judge:** the loans were the **fuel**, but Stresemann’s policies made them possible.
 Remember: “recovery” means the economy **and** politics **and** standing abroad.
 @src m1-23 m1r-25
@@ -46,7 +46,7 @@ Remember: “recovery” means the economy **and** politics **and** standing abr
 - [[Rentenmark]], Nov 1923, ended hyperinflation.
 - Dawes Plan 1924: [[800 million marks]] loan and [[lower payments]].
 - Young Plan 1929: cut to about [[£2,000 million]], until [[1988]].
-- Exports up [[40%]] in 1925–29.
+- Exports up by over [[40%]] in 1925–29.
 - Weakness: it relied on [[US loans]]. “[[Dancing on a volcano]]”.
 # Abroad
 - [[Locarno]] 1925: accepted [[western]] borders.
@@ -91,7 +91,7 @@ Remember: “recovery” means the economy **and** politics **and** standing abr
 > In 1929 that is exactly what happened.
 ? Which figure shows that recovery was incomplete? @G2.2
 = 1.3 million were unemployed in 1929
-- Exports rose by 40%
+- Exports rose by over 40%
 - The Nazis won 12 seats
 - Industry passed its 1913 level
 > Farmers were struggling too.
@@ -100,7 +100,7 @@ Remember: “recovery” means the economy **and** politics **and** standing abr
 (q) “The main reason for the recovery of Germany, in the years 1924–29, was US loans.” How far do you agree? Explain your answer.
 * US loans; the Locarno Treaties
 + US loans | for | The Dawes Plan began with 800 million marks. Loans rebuilt industry, paid for homes and let Germany keep up reparations.
-+ Locarno and the League | against | Better relations restored trust. Exports rose by 40% in 1925–29, and Germany got a seat on the League’s Council in 1926.
++ Locarno and the League | against | Better relations restored trust. Exports rose by over 40% in 1925–29, and Germany got a seat on the League’s Council in 1926.
 + The Rentenmark (own point) | against | It ended hyperinflation. Without a stable currency, no American bank would have lent money.
 + Stresemann’s skill (own point) | both | He was the link between all of these: he ended passive resistance and agreed the Dawes Plan and Locarno.
 J. US loans were the main reason for **economic** recovery, but they depended on the Rentenmark and on trust that Stresemann had built. His leadership was therefore the most important reason overall.

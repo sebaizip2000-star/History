@@ -43,7 +43,7 @@ Almost all Germans were Christians: about **two-thirds Protestant** and **one-th
 | **Deal** | **Concordat**, July 1933. The Church stays out of politics, and the Nazis leave its schools and youth groups alone | A **Reich Church** under **Ludwig Müller** joined the Protestants together under Nazi control |
 | **What went wrong** | Hitler broke it. Catholic schools and youth groups were closed | Many pastors objected to Nazi rules, such as banning Christians with Jewish families |
 | **Opposition** | Pope Pius XI attacked the Nazis in “**With Burning Concern**” (1937) | **Martin Niemöller** set up the **Confessional Church** in 1934. About **6,000** pastors had joined his Emergency League by the end of 1933 |
-| **Punishment** | About 400 priests were sent to Dachau | About 700 pastors were arrested in 1935. Niemöller spent years in camps |
+| **Punishment** | About 400 German priests were sent to Dachau | About 700 pastors were arrested in 1935. Niemöller spent years in camps |
 **So how successful was it?** The Nazis stopped the Churches from acting as an organised opposition. But they never stopped people from **going to church**, and some individuals kept speaking out.
 `,recap:`
 # Terror
@@ -56,7 +56,7 @@ Almost all Germans were Christians: about **two-thirds Protestant** and **one-th
 - Radios: about [[57%]] of homes by 1939, up from [[25%]] in 1933.
 - Newspapers: about [[4,700]] in 1933, no more than [[1,100]] by 1944.
 - [[Nuremberg]] rallies. Berlin [[Olympics]], 1936.
-- Professors sacked: about [[3,000]].
+- Lecturers sacked from 1933: about [[1,200]], or 1 in 10.
 # Churches
 - Catholics: [[Concordat]], July 1933. Broken by Hitler.
 - Pope’s protest, 1937: “[[With Burning Concern]]”.

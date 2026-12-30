@@ -34,7 +34,7 @@ Middle-class women were expected to wear long dresses, to go out with a chaperon
 | **Politics** | The **Nineteenth Amendment** (August 1920) gave all women the vote |
 | **Work** | About 2 million more women had jobs by 1929, or 10.6 million in all. They worked mostly in offices, shops and factories |
 | **Home** | Vacuum cleaners and washing machines saved time |
-| **Freedom** | Divorce doubled, to about 200,000 a year by 1929 |
+| **Freedom** | Divorce doubled, to about 200,000 a year† by 1929 |
 ### The flappers
 **Flappers** were young, mainly middle- and upper-class women in cities. They had short hair and short skirts. They smoked, drank and danced in public, and drove cars.
 @versus Life changed a lot | Life stayed the same
@@ -59,7 +59,7 @@ Use the word **which**. Change depended on **which** women you mean: young and i
 # Women
 - The vote: [[Nineteenth Amendment, 1920]].
 - Extra women with jobs by 1929: about [[2 million]].
-- Divorces: about [[200,000]] a year by 1929.
+- Divorces: about [[200,000]]† a year by 1929.
 - Young women who broke the rules: [[flappers]].
 - Limits: [[lower pay]], [[few women in politics]], [[little change in the countryside]].
 `,quiz:`

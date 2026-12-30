@@ -44,7 +44,7 @@ events:`
 1934.86 | Nov 1934 | Coughlin’s National Union for Social Justice | deal | opposition | Father Coughlin had turned against Roosevelt. | He used his radio show to demand control of the banks. | It claimed over 7 million members by 1936.
 * 1935.28 | April 1935 | Works Progress Administration | deal | second-deal | Unemployment was still about 20%. | It paid people to build roads and schools, and even to act and paint. | It employed about 8.5 million people by 1943.
 * 1935.4 | 27 May 1935 | “Sick chickens” case | deal | opposition | The Schechter brothers had been charged with breaking an NRA code. | The Supreme Court ruled that the NRA was unconstitutional. | A main part of the New Deal was gone, and Roosevelt became angry with the Court.
-* 1935.51 | 5 July 1935 | Wagner Act | deal | second-deal | The end of the NRA had removed workers’ protection. | Workers gained the right to join a union, and bosses could not sack them for it. | Union membership rose from about 3 million to about 9 million by 1939.
+* 1935.51 | 5 July 1935 | Wagner Act | deal | second-deal | The end of the NRA had removed workers’ protection. | Workers gained the right to join a union, and bosses could not sack them for it. | Union membership rose from about 3 million to over 8 million by 1939.
 * 1935.62 | 14 Aug 1935 | Social Security Act | deal | second-deal | There was no national safety net for the old or unemployed. | It set up pensions for people over 65, and unemployment insurance. | Government now took responsibility for welfare. It left out farm and domestic workers.
 1935.69 | 8 Sept 1935 | Huey Long is shot | deal | opposition | He had many enemies in Louisiana. | He died two days later. | Roosevelt’s most dangerous rival was gone.
 1936.02 | Jan 1936 | Supreme Court strikes down the AAA | deal | opposition | The judges said that farming was a matter for the states. | The AAA had to stop. | A new law paid farmers to protect their soil, and a second AAA followed in 1938.
@@ -161,19 +161,19 @@ stats:`
 Cars on the road | About **8 million** in 1920, **23 million** in 1929 | The car led the boom and created other jobs
 Price of a Model T | **$850** in 1908, about **$290** by 1925 | Mass production made goods affordable
 Time to build a Model T | **12½ hours** in 1913, **93 minutes** in 1914 | The assembly line raised output enormously
-Homes with electricity | About **35%** in 1920, **68%** in 1929 (textbook figure) | It created a market for new machines
-Radios bought on hire purchase | About **8 in 10** (textbook figure) | Credit kept the boom going, and made it fragile
+Homes with electricity | About **35%** in 1920, **68%** in 1929 | It created a market for new machines
+Radios bought on hire purchase | About **8 in 10** | Credit kept the boom going, and made it fragile
 Highest rate of income tax | **73%** in 1921, **25%** by 1925 | Republicans left the rich with money to invest
 # Who missed the boom | boom
 Families on under $2,000 a year | About **60%** | Most could not buy much, so demand ran out
-Share of income of the richest 5% | About **a third** (textbook figure) | Wealth was very unequal
+Share of income of the richest 5% | About **a third**† | Wealth was very unequal
 Farmers and their families | Over **1 in 5** Americans | A large group had no share in the boom
-Farm income | **$22,000 million** in 1919, **$13,000 million** in 1928 (textbook figure) | Farming was in trouble long before 1929
+Farm income | **$22,000 million** in 1919, **$13,000 million** in 1928† | Farming was in trouble long before 1929
 # Leisure and women | life
 Homes with a radio | **60,000** in 1920, about **10 million** in 1929 | It created a national culture
 Weekly cinema visits | About **40 million** in 1920, **80 to 95 million** by 1929 (estimates vary) | Leisure became big business
-Women with jobs | About **8.5 million** in 1920, **10.6 million** in 1929 (textbook figure) | Work gave more independence, but it was mostly low paid
-Divorces a year | About **100,000** in 1914, **200,000** in 1929 (textbook figure) | Women were less willing to stay in bad marriages
+Women with jobs | About **8.3 million** in 1920, **10.6 million** in 1929 | Work gave more independence, but it was mostly low paid
+Divorces a year | About **100,000** in 1914, **200,000** in 1929† | Women were less willing to stay in bad marriages
 Women in the House of Representatives, late 1920s | Fewer than **10** of 435 | The vote did not bring political power
 # Intolerance | fear
 Arrested in the Palmer Raids | At least **6,000**. Over **500** deported | The government itself joined in the Red Scare
@@ -200,8 +200,8 @@ Money returned to banks, March 1933 | About **$1,000 million** | Roosevelt broug
 People in the CCC, 1933–42 | **2.5 to 3 million** | It gave work, though only for a short time
 People in the WPA, 1935–43 | About **8.5 million** | It was the largest job programme
 Unemployment | **25%** in 1933, **14%** in 1937, **19%** in 1938, **10%** in 1941 | The New Deal helped, but war ended the problem
-Union members | About **3 million** in 1933, **9 million** in 1939 (textbook figure) | The Wagner Act gave workers power
-Farms with electricity | About **1 in 10** in 1935, **1 in 3** by 1941 (textbook figure) | Rural electrification changed country life
+Union members | About **3 million** in 1933, over **8 million** in 1939 | The Wagner Act gave workers power
+Farms with electricity | About **1 in 10** in 1935, **1 in 3** by 1941† | Rural electrification changed country life
 # Opposition | deal
 Share Our Wealth clubs, 1935 | **27,000**, claiming **7.5 million** members | Many people wanted Roosevelt to do more
 Coughlin’s listeners | Up to **30 million** a week | Radio gave critics great power

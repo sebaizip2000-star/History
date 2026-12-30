@@ -5,7 +5,7 @@ Mao said that “women hold up **half the sky**”. Before 1949, most marriages 
 | Change | Detail |
 | **Marriage Law**, 1950 | No arranged marriages, child brides or concubines. Women could own property and ask for a divorce |
 | **Electoral Law**, 1953 | Women had the same vote as men |
-| **Work** | Women rose from about 8% of the workforce in 1949 to about 30% in the 1960s |
+| **Work** | Women rose from about 8%† of the workforce in 1949 to about 30%† in the 1960s |
 | **Communes**, 1958 | Nurseries and canteens freed women from housework, so that they could do farm work |
 | **Education** | Far more girls went to school, and literacy rose |
 @versus Real change | Limits
@@ -48,7 +48,7 @@ Mao said, “Let a **hundred flowers** bloom, let a hundred schools of thought c
 ### Why did Mao do it?
 @versus He was honest | It was a trap
 The economy was doing well, so he felt confident | He wanted his enemies to show themselves
-He needed educated people to help build China | He later said that he had wanted to “lure the snakes out of their holes”
+He needed educated people to help build China | He later claimed that he had wanted to lure the “snakes” out of their holes
 He wanted officials to do their jobs better | He was worried by the uprising in **Hungary** in 1956
 >>
 Most historians think that he was surprised by how strong the criticism was. You can argue either side if you give a reason.
@@ -58,7 +58,7 @@ Most historians think that he was surprised by how strong the criticism was. You
 `,recap:`
 # Women
 - Law of 1950: [[Marriage Law]]. It banned [[arranged marriages]].
-- Workforce: [[8%]] in 1949, [[30%]] in the 1960s.
+- Workforce: [[8%]]† in 1949, [[30%]]† in the 1960s.
 - Main limit: [[old attitudes in the villages]].
 # Thought Reform
 - Began in [[autumn 1951]].

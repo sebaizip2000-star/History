@@ -4,10 +4,10 @@ topic('second-deal',{lead:'Jobs, unions and pensions: the laws of 1935, and the 
 By 1935 one worker in five was still unemployed. The Supreme Court had struck down the NRA, and critics such as [Huey Long](#opposition-learn) said that Roosevelt was doing too little. An election was coming in 1936. So in 1935 he turned more towards **workers, the old and the poor**.
 | Measure, 1935 | What it did | Why it mattered |
 | **WPA**, Works Progress Administration | Paid people to build roads, schools and airports, and to write, act and paint | About **8.5 million** people worked for it by 1943 |
-| **Wagner Act** | Workers could join a union, and bosses could not sack them for it | Union membership rose from about 3 million to **9 million** by 1939 |
+| **Wagner Act** | Workers could join a union, and bosses could not sack them for it | Union membership rose from about 3 million to over **8 million** by 1939 |
 | **Social Security Act** | Pensions for over-65s, unemployment insurance, and help for disabled people | The start of a national **welfare system** |
 | **Banking Act** | The federal government gained more control over the banks and interest rates | Banks were run for the nation, not only for Wall Street |
-| **Rural Electrification Administration** | Lent money to groups of farmers to bring in power lines | Farms with electricity: about 1 in 10 in 1935, 1 in 3 by 1941 |
+| **Rural Electrification Administration** | Lent money to groups of farmers to bring in power lines | Farms with electricity: about 1 in 10 in 1935, 1 in 3 by 1941† |
 ### The WPA in numbers
 @stats
 8.5 million | people employed, 1935–43
@@ -134,7 +134,7 @@ For all its energy, the New Deal failed. It never solved unemployment, and it wa
 + Your knowledge challenges it | against | Unemployment fell from 25% to 14% by 1937, banks were saved, and Social Security still exists.
 J. The extract judges the New Deal by **one** aim, which is recovery. On that it is mostly right. But the New Deal also aimed at **relief and reform**, where it achieved a great deal, so “failed” is too strong.
 (a) Source B supports the view that the New Deal failed. It says that “ten million Americans are still without work” in 1938, and this is accurate, because unemployment had risen from about 14% to 19% after Roosevelt cut spending in 1937. It also supports the extract’s point that he “never solved unemployment”. War orders after 1939 did what the New Deal had not, and by 1943 unemployment was under 2%.
-(a) However, Source A shows that success should not be measured only in jobs. The worker says that before the Wagner Act a union member was “out of the gate by noon”, and afterwards they “sat at the same table as the boss”. Union membership tripled to about 9 million by 1939, and the Social Security Act gave the country its first national pensions. These changes lasted. I therefore disagree with the extract to a fair extent. The New Deal did not end the Depression, but it kept millions of people alive and changed what government does for its citizens.
+(a) However, Source A shows that success should not be measured only in jobs. The worker says that before the Wagner Act a union member was “out of the gate by noon”, and afterwards they “sat at the same table as the boss”. Union membership almost tripled to over 8 million by 1939, and the Social Security Act gave the country its first national pensions. These changes lasted. I therefore disagree with the extract to a fair extent. The New Deal did not end the Depression, but it kept millions of people alive and changed what government does for its citizens.
 - What you mean by **success**
 - Figures for 1933, 1937 **and** 1938
 - Social Security or the Wagner Act as lasting reform
