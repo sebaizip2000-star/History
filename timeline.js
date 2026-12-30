@@ -42,7 +42,7 @@ function draw(){
  d.dataset.sec=H().S.n; d.dataset.view=view;
  $$('#tl-s button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===key)); $$('#tl-v button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===view)); $$('#tl-c button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===colour));
  $('#tl-p').innerHTML=`<option value="">All periods</option>${H().periods.map((p,i)=>`<option value="${i}">${p[1]}–${p[2]}: ${p[0]}</option>`).join('')}`; $('#tl-p').value=per;
- $('#tl-t').innerHTML=H().ths.map((t,i)=>`<button data-t="${t}" ${colour==='theme'?`data-h="${i+1}"`:''} aria-pressed="${on(t)}"><i></i>${H().themes[t]}</button>`).join('')+(off[key].size?'<button data-t="">Show all</button>':'')+(colour==='period'?`<span class="pk">${H().periods.map((p,i)=>`<span data-h="${i+1}"><i></i>${p[0]}</span>`).join('')}</span>`:'');
+ $('#tl-t').innerHTML=H().ths.map((t,i)=>view==='people'&&!H().people.some(p=>p.theme===t)?'':`<button data-t="${t}" ${colour==='theme'?`data-h="${i+1}"`:''} aria-pressed="${on(t)}"><i></i>${H().themes[t]}</button>`).join('')+(off[key].size?'<button data-t="">Show all</button>':'')+(colour==='period'?`<span class="pk">${H().periods.map((p,i)=>`<span data-h="${i+1}"><i></i>${p[0]}</span>`).join('')}</span>`:'');
  $('.tl-key').hidden=view==='people'; $('#tl-b').innerHTML=({all,events,people})[view]();
 }
 const fresh=()=>{ draw(); $('#tl-b').scrollTop=0; };

@@ -34,7 +34,7 @@ Rich businessmen, including the **du Pont** family, set up the **American Libert
 # “He does not go far enough”
 | | Huey Long | Father Coughlin | Dr Townsend |
 | **Who?** | Senator and former Governor of Louisiana | A Catholic priest with a radio show | A retired doctor in California |
-| **Plan** | “**Share Our Wealth**”: limit fortunes to about $3 million, and give every family $5,000 | **National Union for Social Justice**: control the banks and pay fair wages | $200 a month for everyone over 60, who had to spend it |
+| **Plan** | “**Share Our Wealth**”: put a limit on huge fortunes, and give every family $5,000 | **National Union for Social Justice**: control the banks and pay fair wages | $200 a month for everyone over 60, who had to spend it |
 | **Support** | 27,000 clubs, claiming 7.5 million members | Up to 40 million listeners, and over 7 million members claimed | Millions of older people |
 | **What happened?** | Shot in September **1935** | Backed a new party in 1936, which won only 2% of the vote. Later openly anti-Jewish | Lost support after Social Security |
 Coughlin’s story is a good example of **change**. In 1932–33 he said, “**Roosevelt or ruin**”. By 1934 he had turned against him, because Roosevelt had not taken control of the banks.
@@ -118,7 +118,7 @@ M. **Judge:** separate **power** from **popularity**. The Court had the first an
 `,exam:`
 # 6 | Two features @U5.3
 (q) Describe **two** features of **either** Huey Long’s “Share Our Wealth” campaign **or** the Liberty League.
-(a) One feature of “Share Our Wealth” was that it wanted to take money from the very rich. Long planned to limit fortunes to about $3 million and use the rest to give each family $5,000.
+(a) One feature of “Share Our Wealth” was that it wanted to take money from the very rich. Long planned to put a limit on huge fortunes and use the rest to give each family $5,000.
 (a) Another feature was its wide popular support. By 1935 there were about 27,000 clubs, which claimed about 7.5 million members.
 - Two features, each with a detail
 - Not the story of Long’s life

@@ -202,3 +202,5 @@ textarea{width:100%;min-height:84px;padding:10px 12px;border:1.5px solid var(--l
 .body h4{margin:18px 0 4px}.exam .extract{background:var(--bg)}
 @media print{#tl{display:none!important}}
 #top nav a,#top .home{white-space:nowrap}#top nav .lg{margin-left:.28em}#nav-checklist .lg{margin-left:0!important}@media(max-width:1240px){#nav-emergency .lg{display:none}}.sec>.tlink{margin:12px 0 0}
+.onphone{display:none}.onwide .dg{max-width:720px}@media(max-width:560px){.onwide{display:none}.onphone{display:block}.bars>div{grid-template-columns:minmax(0,1fr);gap:4px;padding:6px 0}}
+.swipe{display:none}@media(max-width:560px){.swipe{display:block;font-size:14px;color:var(--soft);margin:6px 0 0!important}}.tight .dg{max-width:620px!important}
