@@ -16,7 +16,7 @@ He thought that economic growth needed **order**. He set out four principles tha
 In December 1986 students marched in Hefei, Shanghai, Beijing and other cities. They wanted more democracy and better living conditions. The astronomer **Fang Lizhi** encouraged them. Deng blamed **Hu Yaobang**, the General Secretary, for being too soft, and he had to resign in **January 1987**.
 ### Why did protest return in 1989?
 @web Causes of the 1989 protests
-Prices | Inflation of about 18% in 1988 hurt students and workers
+Prices | Inflation of about 18%† in 1988 hurt students and workers
 Corruption | Children of leaders got rich from the reforms
 Freedom | Students had seen the West, and Gorbachev’s reforms in the USSR
 Hu Yaobang | His death gave people a reason to gather
@@ -121,11 +121,11 @@ M. **Judge:** economic reform without political reform links both. It created ho
 (q) “The main reason for the protests in Tiananmen Square in 1989 was the demand for democracy.” How far do you agree? Explain your answer.
 * the demand for democracy; inflation
 + Demand for democracy | for | Democracy Wall (1978), the 1986 protests and the “Goddess of Democracy” show that it was a long-term aim.
-+ Inflation | against | Prices rose by about 18% in 1988, which brought in workers.
++ Inflation | against | Prices rose by about 18%† in 1988, which brought in workers.
 + Corruption (own point) | against | The families of leaders gained most from the reforms.
 + Death of Hu Yaobang (own point) | against | It gave a legal reason to gather and turned sadness into protest.
 J. Demand for democracy was the main reason that **students** protested. But it had failed in 1979 and 1986. In 1989 the protest became so **large** because of economic anger, so both were needed.
-(a) The demand for democracy was a major reason, because it had been growing for over ten years. In 1978 Wei Jingsheng had called it the “Fifth Modernisation”, and in December 1986 students marched in several cities. In May 1989 about 3,000 students went on hunger strike for talks with the government. This shows that they wanted political change and not only lower prices. However, earlier protests had been small and were easily stopped. In 1989 up to a million people joined in. The difference was inflation of about 18%, which affected workers and officials as well as students. Therefore democracy explains why the protests began, but the economy explains their size.
+(a) The demand for democracy was a major reason, because it had been growing for over ten years. In 1978 Wei Jingsheng had called it the “Fifth Modernisation”, and in December 1986 students marched in several cities. In May 1989 about 3,000 students went on hunger strike for talks with the government. This shows that they wanted political change and not only lower prices. However, earlier protests had been small and were easily stopped. In 1989 up to a million people joined in. The difference was inflation of about 18%†, which affected workers and officials as well as students. Therefore democracy explains why the protests began, but the economy explains their size.
 - Long-term, short-term and trigger causes
 - Evidence from before 1989
 - Different reasons for different **groups**

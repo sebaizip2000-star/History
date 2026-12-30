@@ -63,7 +63,7 @@ extra His friends, the “Ohio Gang”, were caught up in corruption scandals.
 1921.17-1923.6 | President
 # Calvin Coolidge | boom | 1872–1933 | US President, 1923–29 | boom
 why He believed in laissez-faire, which meant leaving business alone. The boom happened under him.
-extra He is remembered for saying that “the chief business of the American people is business”.
+extra He is remembered for saying that “the chief business of the American people is business”†.
 1921.17-1923.6 | Vice-President
 1923.6-1929.17 | President
 # Herbert Hoover | slump | 1874–1964 | US President, 1929–33 | depression
@@ -183,7 +183,7 @@ Limit on immigrants, from 1924 | **2%** of those living there in 1890 | The date
 # Prohibition | fear
 Speakeasies in New York by 1929 | Over **30,000** | There were more than the legal bars before
 Prohibition agents | About **1,500** at first, never more than about **3,000** | The law could not be enforced
-Capone’s income | An estimated **$60 million** a year from alcohol | The law made gangsters rich
+Capone’s income | An estimated **$60 million** a year† from alcohol | The law made gangsters rich
 Prohibition staff sacked by 1930, for bribes and other reasons | About **1 in 11** | Corruption spread
 # The Crash | slump
 Shares sold on 24 October 1929 | Nearly **13 million** | Panic had begun

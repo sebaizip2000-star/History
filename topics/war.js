@@ -17,7 +17,7 @@ From 1942 the British bombed cities by night, and the Americans bombed factories
 Over 300,000 | Germans killed by bombing
 800,000 | wounded
 20% | of housing destroyed
-About a third | of aircraft and tank production lost
+About a third | of aircraft and tank production lost†
 >>
 - **Hamburg**, July 1943: a firestorm killed around 40,000 people.
 - **Dresden**, February 1945: about 25,000 people were killed in two nights.

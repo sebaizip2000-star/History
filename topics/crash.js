@@ -45,7 +45,7 @@ Banks had lent money to speculators, and had bought shares with their customers�
 1931 | 15.9 | 16%
 1932 | 23.6 | 24%
 1933 | 24.9 | 25%
-> **In an essay:** in four years it went from about 1.5 million people to nearly 13 million. In some cities it was much worse. About half of Cleveland’s workers had no job in 1932.
+> **In an essay:** in four years it went from about 1.5 million people to nearly 13 million. In some cities it was much worse. About half of Cleveland’s workers† had no job in 1932.
 >>
 ### Farming
 Prices fell by more than half, and many crops cost more to harvest than they sold for. Farmers left them to rot while people in cities went hungry. Those who could not pay their loans were **evicted**. From about 1931 there was also a long **drought** on the Great Plains, which led to the **Dust Bowl**.

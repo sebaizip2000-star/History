@@ -1,7 +1,7 @@
 topic('hungary',{lead:'In 1956 Hungarians tried to break free. The Soviet answer showed the world how far reform could go.',learn:`
 ## rule | Soviet rule in Hungary | W3.4
 # Hungary under Rákosi
-From 1949 Hungary was run by **Mátyás Rákosi**, who called himself “Stalin’s best pupil”.
+From 1949 Hungary was run by **Mátyás Rákosi**, who called himself “Stalin’s best pupil”†.
 | Problem | Detail |
 | **Terror** | The secret police, the **ÁVH**, arrested hundreds of thousands of people. About 2,000 were executed† |
 | **Poverty** | Food and goods were sent to the USSR, and living standards fell |
@@ -48,7 +48,7 @@ M. **Judge:** Hungary **confirmed** how Europe was divided. It did not change it
 !!!
 `,recap:`
 # Causes
-- Leader: [[Rákosi]], “Stalin’s best pupil”. Secret police: [[ÁVH]].
+- Leader: [[Rákosi]], “Stalin’s best pupil”†. Secret police: [[ÁVH]].
 - Trigger: Khrushchev’s [[Secret Speech]], February 1956.
 - Protests began on [[23 October 1956]].
 - Nagy’s boldest demand: [[leaving the Warsaw Pact]].

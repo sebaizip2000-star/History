@@ -81,7 +81,7 @@ extra He won the Nobel Peace Prize in 1926. He warned that Germany was “dancin
 1923.9-1929.75 | Foreign Minister
 # Paul von Hindenburg | gov | 1847–1934 | War hero and President | rise
 why He ruled by decree from 1930, and in January 1933 he gave Hitler the job of Chancellor.
-extra He had dismissed Hitler as a “Bohemian corporal” and refused him the job in August 1932.
+extra He had dismissed Hitler as a “Bohemian corporal”† and refused him the job in August 1932.
 1918.0-1919.5 | Army commander
 1925.32-1934.58 | President of Germany
 ## The end of democracy

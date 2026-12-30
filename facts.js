@@ -9,7 +9,7 @@ for(const H of Object.values(HIST)){
  const by=[...new Set(H.people.map(p=>p.page))];
  add(H,'people','Key people','Who they were and why they matter','Know what each person did, and one thing it changed.',['Person','Role','Why they matter'],by.map(b=>[b,'',H.people.filter(p=>p.page===b).map(p=>[p.name,p.role,p.why+(p.extra?`<small class="plus">${p.extra}</small>`:'')])]));
  add(H,'events','Events','Why they happened and what they led to','Every cause and consequence question starts here.',['Event','Why it happened','What it led to'],H.periods.map((p,i)=>[p[0],`${p[1]}–${p[2]}. For the full story of each event, use the Timeline button or the notes.`,H.events.filter(e=>e.period===i).map(e=>[`${e.name}<small class="plus">${e.date}</small>`,e.why,e.led])]));
- add(H,'stats','Statistics','Figures to prove your points, by theme','A figure only earns marks if you say what it proves. A figure marked † comes from school books and could not be confirmed in another source.',['What it measures','Figure','What it proves'],H.stats.map(s=>[s.name,'',s.rows]));
+ add(H,'stats','Statistics','Figures to prove your points, by theme','A figure only earns marks if you say what it proves. A figure marked † could not be confirmed in another source.',['What it measures','Figure','What it proves'],H.stats.map(s=>[s.name,'',s.rows]));
  add(H,'words','Key words','Terms you need to use correctly','Using these exactly makes an answer sound precise.',['Word','Meaning'],[['Key words','',H.terms]]);
 }
 }

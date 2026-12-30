@@ -35,12 +35,12 @@ Politics | Candidates needed the “dry” vote
 ### Why did it fail?
 | Reason | Evidence |
 | **Demand did not go away** | New York had over 30,000 **speakeasies** by 1929 |
-| **Too few agents** | About 1,500 at first, for the whole country and 18,600 miles of coast and border |
+| **Too few agents** | About 1,500 at first, for the whole country and 18,600 miles† of coast and border |
 | **Supply was easy** | **Bootleggers** brought it from Canada and the Caribbean. People made **moonshine** at home |
 | **Corruption** | About 1 in 11 of all Prohibition staff had been sacked by 1930, and police and judges took bribes |
 | **The public did not support it** | Ordinary people became lawbreakers |
 ### The gangsters
-Gangs fought over a business worth about $2,000 million a year. The most famous boss was **Al Capone** in Chicago, who made an estimated **$60 million** a year from alcohol. The mayor, “Big Bill” Thompson, was on his side.
+Gangs fought over a business worth about $2,000 million a year†. The most famous boss was **Al Capone** in Chicago, who made an estimated **$60 million**† a year from alcohol. The mayor, “Big Bill” Thompson, was on his side.
 On **14 February 1929** men dressed as policemen shot seven members of a rival gang. This was the **St Valentine’s Day Massacre**. People had seen Capone as a kind of hero, and now they were disgusted. He was jailed in 1931, for **not paying his taxes**.
 ### Why did it end in 1933?
 @chain Gang violence shocks people > The **Depression** begins > Legal alcohol would bring **jobs and taxes** > Roosevelt promises to end it > **5 December 1933** The Twenty-first Amendment
@@ -66,7 +66,7 @@ If an extract says that Prohibition was a **complete** failure, test the word �
 - Pressure group: [[Anti-Saloon League]].
 - Illegal bars: [[speakeasies]], over [[30,000]] in New York.
 - Agents at first: about [[1,500]].
-- Capone’s income: an estimated [[$60 million]] a year.
+- Capone’s income: an estimated [[$60 million]]† a year.
 - Massacre: [[14 February 1929]], [[seven]] dead.
 - Ended by the [[Twenty-first Amendment]].
 `,quiz:`
@@ -131,11 +131,11 @@ Prohibition was a disaster. It did not stop drinking. It handed a fortune to cri
 >>
 (q) Extract C suggests that Prohibition was a disaster. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer.
 + Source A supports the extract | for | Bars reopened in days, and “half my squad drank there”. That fits the claim that the police were corrupted.
-+ Your knowledge supports it | for | Over 30,000 speakeasies in New York, Capone’s $60 million a year and the 1929 massacre.
++ Your knowledge supports it | for | Over 30,000 speakeasies in New York, Capone’s $60 million† a year and the 1929 massacre.
 + Source B challenges it | against | “Men bring home their wages.” For poor families it had some success, at least in 1922.
 + Your knowledge challenges it | against | Drinking fell, and so did deaths from liver disease, mainly in the early 1920s.
 J. I mostly agree. The benefits were real, but they were **early** and faded, while crime and corruption **grew** and lasted beyond 1933.
-(a) Source A strongly supports the view that Prohibition was a disaster. Bars that were closed “on Monday” were open “by Thursday”, and police officers were drinking in them, which matches the extract’s claim that the police were corrupted. My own knowledge agrees. About one in eleven Prohibition staff had been sacked by 1930, and New York had over 30,000 speakeasies by 1929. Al Capone made about $60 million a year, so the law had “handed a fortune to criminals”.
+(a) Source A strongly supports the view that Prohibition was a disaster. Bars that were closed “on Monday” were open “by Thursday”, and police officers were drinking in them, which matches the extract’s claim that the police were corrupted. My own knowledge agrees. About one in eleven Prohibition staff had been sacked by 1930, and New York had over 30,000 speakeasies by 1929. Al Capone made about $60 million† a year, so the law had “handed a fortune to criminals”.
 (a) Source B, however, shows a different side. It says that the saloons were shut and “children with shoes” were seen where there had been none. This suggests that the extract goes too far when it says that Prohibition “did not stop drinking”, because it did reduce it, above all among the poor. But Source B is from 1922, before the gangs were at their strongest. Overall I agree with the extract to a large extent, because the early gains were outweighed by crime that grew worse each year.
 - The claim in Extract C, tested point by point
 - Both sources used on **both** sides if possible

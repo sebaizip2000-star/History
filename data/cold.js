@@ -94,7 +94,7 @@ why He never trusted Stalin, and his “iron curtain” speech told the world th
 1951.82-1955.26 | Prime Minister again
 # Mátyás Rákosi | east | 1892–1971 | Communist leader of Hungary | hungary
 why His rule of terror made Hungarians ready to rebel.
-extra He called himself “Stalin’s best pupil” and cut away opponents bit by bit, using “salami tactics”.
+extra He called himself “Stalin’s best pupil”† and cut away opponents bit by bit, using “salami tactics”.
 1947.6-1956.55 | Leader of Hungary
 # Imre Nagy | east | 1896–1958 | Reforming Prime Minister of Hungary | hungary
 why His plan to leave the Warsaw Pact led to the Soviet invasion.

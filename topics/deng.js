@@ -30,13 +30,13 @@ Under the **household responsibility system**, a family was given a plot to farm
 >>
 ### Industry and privatisation
 - Managers of state factories could keep some **profit** and pay bonuses.
-- People could set up **small private businesses**. Village factories employed over 90 million people by the end of the 1980s.
+- People could set up **small private businesses**. Village factories employed over 90 million people† by the end of the 1980s.
 - From **1984** a new plan gave city firms much more freedom over prices and pay.
 ### Westernisation
 In 1980 four **Special Economic Zones** (SEZs) opened, including **Shenzhen**, near Hong Kong. They offered foreign firms low taxes and cheap workers. Foreign trade grew about **five times** between 1978 and 1989. Coca-Cola, Western music and jeans arrived. Students studied abroad.
 @versus Successes | Problems
 Living standards rose quickly | The gap between rich and poor grew, and so did the gap between coast and inland
-More food and consumer goods | **Inflation** reached about 18% in 1988
+More food and consumer goods | **Inflation** reached about 18%† in 1988
 Modern technology arrived | **Corruption** by officials
 Hundreds of millions escaped extreme poverty over time | Workers lost the “iron rice bowl”, which meant a job for life
 >>

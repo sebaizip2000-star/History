@@ -14,7 +14,7 @@ Now nobody could hold China together. The generals he had appointed kept their s
 @web Life under the warlords
 Taxes | Some collected them many years in advance
 War | Armies fought hundreds of small wars and robbed villages
-Hunger | In 1920–21 about half a million people died of famine in the north
+Hunger | In 1920–21 about half a million people† died of famine in the north
 Opium | Peasants were made to grow it, because it paid for soldiers
 No law | Bandits were everywhere, and the government in Beijing had no power
 >>
@@ -25,7 +25,7 @@ No law | Bandits were everywhere, and the government in Beijing had no power
 
 ## mayfourth | The May Fourth Movement | C1.4
 # The May Fourth Movement, 1919
-China had joined the First World War on the side of the Allies and sent about 140,000 workers to Europe. It expected to get back **Shandong**, which Germany had controlled.
+China had joined the First World War on the side of the Allies and sent about 140,000 workers† to Europe. It expected to get back **Shandong**, which Germany had controlled.
 Instead, the **Treaty of Versailles** gave it to **Japan**.
 @steps From a march to a movement
 4 May 1919 | About **3,000 students** march to Tiananmen Square in Beijing. They burn the house of a pro-Japanese minister.
@@ -110,7 +110,7 @@ May Fourth is good evidence for **three** themes: foreign influence (Versailles)
 - A detail from **each** event
 # 8 | Two causes @C1.4
 (q) Explain **two** causes of the May Fourth Movement (1919).
-(a) One cause was the Treaty of Versailles. China had supported the Allies in the First World War and sent about 140,000 workers. It expected to get Shandong back from Germany, but the treaty gave it to Japan. This felt like a betrayal, and so about 3,000 students marched in Beijing on 4 May.
+(a) One cause was the Treaty of Versailles. China had supported the Allies in the First World War and sent about 140,000 workers†. It expected to get Shandong back from Germany, but the treaty gave it to Japan. This felt like a betrayal, and so about 3,000 students marched in Beijing on 4 May.
 (a) Another cause was the spread of new ideas. Magazines such as New Youth, edited by Chen Duxiu, had attacked Confucian traditions and called for science and democracy. As a result, students already believed that China had to change, so they were ready to act when the news from Versailles arrived.
 - One **trigger** and one **longer-term** cause
 - Exact details

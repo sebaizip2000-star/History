@@ -199,7 +199,7 @@ Deaths in the Cultural Revolution | From **500,000 to 2 million** (estimates var
 Grain harvest | **305 million** tonnes in 1978, **407 million** in 1984 | Letting peasants keep the profit worked
 Income per person in the countryside | **134** yuan in 1978, **355** in 1984 | Peasants gained first from the reforms
 Foreign trade | **$21,000 million** in 1978, over **$110,000 million** in 1989 | China opened to the world
-Inflation in 1988 | About **18%** | It is one reason for the protests of 1989
+Inflation in 1988 | About **18%**† | It is one reason for the protests of 1989
 # Population and protest | people
 Population | **540 million** in 1949, about **960 million** in 1978 | It explains the one-child policy
 Sentence given to Wei Jingsheng | **15 years** | Deng’s freedom had strict limits

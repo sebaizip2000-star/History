@@ -31,9 +31,9 @@ In the **short term** it was a defeat. In the **long term** it was a turning poi
 Japan had taken **Manchuria** in 1931. Chiang is reported to have said, “The Japanese are a disease of the skin, the Communists are a disease of the **heart**.” So he fought the CCP first, and many people were angry.
 @chain **Dec 1936** General **Zhang Xueliang** kidnaps Chiang at **Xi’an** > Chiang agrees to stop the civil war > **July 1937** Japan attacks near Beijing > The **Second United Front** is made
 # War, 1937–45
-Japan soon took the main cities in the east. In **December 1937** it captured **Nanjing**, and its soldiers murdered up to **300,000** people. The GMD moved its capital west to **Chongqing**. In all, about 15 to 20 million Chinese people died in the war.
+Japan soon took the main cities in the east. In **December 1937** it captured **Nanjing**, and its soldiers murdered up to **300,000** people. The GMD moved its capital west to **Chongqing**. In all, about 15 to 20 million Chinese people† died in the war.
 | | GMD | CCP |
-| **Fighting** | Fought most of the big battles and lost about 3 million men killed or wounded. Later it held back and waited for the USA | Guerrilla attacks behind Japanese lines, and the **Hundred Regiments Offensive** (1940) |
+| **Fighting** | Fought most of the big battles and lost about 3 million men killed or wounded†. Later it held back and waited for the USA | Guerrilla attacks behind Japanese lines, and the **Hundred Regiments Offensive** (1940) |
 | **Treatment of people** | High taxes and forced army service. In 1938 it broke the dams on the **Yellow River** to stop Japan, and hundreds of thousands of Chinese people drowned or starved | Soldiers were told not to steal. Rents were lowered, and there were schools and village meetings |
 | **Reputation** | Corrupt, with terrible inflation | Honest and patriotic |
 | **By 1945** | Tired and unpopular | **1.2 million** members and an army of about 900,000 |

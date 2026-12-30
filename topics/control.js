@@ -18,7 +18,7 @@ There were only about **20,000** people in the Gestapo in 1939, for a population
 | **Radio** | Cheap sets were made, so about **57%** of homes had one by 1939, up from 25% in 1933 (some textbooks say 70%). Loudspeakers were put up in streets and factories |
 | **Newspapers** | Editors were told what to print. There were about 4,700 papers in 1933, and no more than **1,100** by 1944 |
 | **Rallies** | Huge meetings at **Nuremberg** every year, with lights, flags and marching |
-| **Books** | In May 1933 students burned about 20,000 in Berlin, mainly by Jewish or left-wing writers |
+| **Books** | In May 1933 students burned about 20,000† in Berlin, mainly by Jewish or left-wing writers |
 | **Film** | Every film plot had to be approved, and newsreels were shown before each one |
 | **Sport** | The **1936 Berlin Olympics** showed a modern, successful Germany. Germany won the most medals |
 | **Art and music** | Modern art was called “degenerate”, and jazz was discouraged |

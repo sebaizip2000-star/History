@@ -36,7 +36,7 @@ Schools closed for up to two years, and most universities until about 1970. When
 # What did the Cultural Revolution do?
 | Area | Effect |
 | **People** | From 500,000 to 2 million died (estimates vary). Tens of millions suffered |
-| **Education** | Years were lost. By 1982 only about 1% of adults had a degree |
+| **Education** | Years were lost. By 1982 only about 1% of adults† had a degree |
 | **Economy** | Industrial output in 1968 was over 10% lower than in 1966 |
 | **Culture** | Jiang Qing allowed only a few “model” operas and plays |
 | **The Party** | Liu died in prison in 1969. Deng was sent to work in a tractor factory |
@@ -139,12 +139,12 @@ If an essay is about foreign influence, the split is the moment when it **change
 # 16 | The effects @C4.3
 (q) “The most important effect of the Cultural Revolution was the damage to education.” How far do you agree? Explain your answer.
 * education; Mao’s position
-+ Education | for | Schools closed for up to two years. 16 million young people were sent away. By 1982 only about 1% had a degree.
++ Education | for | Schools closed for up to two years. 16 million young people were sent away. By 1982 only about 1% had a degree†.
 + Mao’s position | against | Liu and Deng were removed, and the cult made him all-powerful until 1976.
 + Economy (own point) | against | Industrial output in 1968 was over 10% lower than in 1966.
 + Human suffering (own point) | against | From 500,000 to 2 million people died, and families were torn apart.
 J. In the **short term** the effect on Mao’s power was the most important, because that was the purpose. In the **long term** the damage to education lasted much longer than Mao did, so I agree.
-(a) The damage to education was very important because it lasted so long. From the summer of 1966 schools were closed so that students could join the Red Guards. Teachers were beaten, and most universities did not open again until about 1970. After 1968 about 16 million young people were sent to work in the countryside, and many never returned to study. The census of 1982 showed that only about 1% of people had a degree. This mattered because Deng needed experts for his Four Modernisations and could not find enough. The effect on Mao’s position, by contrast, ended with his death in 1976.
+(a) The damage to education was very important because it lasted so long. From the summer of 1966 schools were closed so that students could join the Red Guards. Teachers were beaten, and most universities did not open again until about 1970. After 1968 about 16 million young people were sent to work in the countryside, and many never returned to study. The census of 1982 showed that only about 1% of people† had a degree. This mattered because Deng needed experts for his Four Modernisations and could not find enough. The effect on Mao’s position, by contrast, ended with his death in 1976.
 - At least three effects
 - Evidence from after 1968 as well as before
 - A comparison of short-term and long-term effects

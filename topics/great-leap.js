@@ -17,7 +17,7 @@ Collectives were joined into huge **communes**, each with about **5,000 families
 | **Work** | In teams, for long hours, with loudspeakers playing slogans |
 | **Private life** | No private plots or animals. Even cooking pots were given up for steel |
 ### Backyard furnaces
-People were told to make steel at home. About **600,000**† small furnaces were built, and up to 90 million people worked on them. They melted pots, tools and bicycles.
+People were told to make steel at home. About **600,000**† small furnaces were built, and up to 90 million people† worked on them. They melted pots, tools and bicycles.
 @chain Steel output seems to rise to 11 million tonnes in 1958 > About **3 million tonnes** are useless > Trees are cut down for fuel > Farmers make steel, so **crops are left in the fields**
 ### Other mistakes
 - **False science:** seeds were planted too deep and too close together, following the Soviet scientist **Lysenko**.
@@ -118,7 +118,7 @@ M. **Judge:** the furnaces were a **symptom**. The deeper cause was a system in 
 `,exam:`
 # 8 | Two causes @C3.7
 (q) Explain **two** causes of the famine in China in the years 1959–61.
-(a) One cause was the policy of making steel. In 1958 up to 90 million people worked on about 600,000† backyard furnaces. Many of them were peasants, so crops were left to rot in the fields. As a result, there was less food, even though 1958 had been a good year for growing.
+(a) One cause was the policy of making steel. In 1958 up to 90 million people† worked on about 600,000† backyard furnaces. Many of them were peasants, so crops were left to rot in the fields. As a result, there was less food, even though 1958 had been a good year for growing.
 (a) Another cause was false reporting. Officials were afraid to admit failure, after about 500,000 people had been punished in 1957. They claimed record harvests. The state then took its share of these imaginary figures, so villages were left with almost nothing to eat.
 - Causes of the **famine**
 - Numbers and examples

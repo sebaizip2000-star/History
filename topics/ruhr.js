@@ -23,7 +23,7 @@ M. Effect 2: **anger and unity**, then **extremism**. Calling off resistance mad
 War debts | The government had borrowed and printed money to pay for the First World War
 Reparations | £6,600 million was owed, and it had to be paid in gold or foreign money
 Loss of the Ruhr | Fewer goods were made and less tax was paid
-Printing money | By late 1923 about 300 paper mills and 2,000 printing firms were making banknotes
+Printing money | By late 1923 about 300 paper mills† and 2,000 printing firms† were making banknotes
 >>
 More money was chasing fewer goods. That is the key idea.
 ### How bad was it?

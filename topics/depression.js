@@ -3,7 +3,7 @@ topic('depression',{lead:'What it was like to live through the Depression, and w
 # What did Hoover do?
 **Herbert Hoover** believed in “**rugged individualism**”: people should solve their own problems, and help from the government would make them weak. He also expected the slump to be short, as others had been.
 @steps From waiting to acting | Government action
-1929–30 | He asks business leaders **not to cut wages**. Most soon do. Taxes are cut by $130 million | 2
+1929–30 | He asks business leaders **not to cut wages**. Most soon do. Taxes are cut by $130 million† | 2
 June 1930 | The **Hawley–Smoot Tariff** raises taxes on imports. Other countries reply, and trade falls | 3
 1931 | Work starts on the **Hoover Dam**. Charities and states are left to help the poor | 4
 Jan 1932 | The **Reconstruction Finance Corporation** lends money to banks and big firms, with $2,000 million | 7
@@ -27,9 +27,9 @@ M. **Judge:** his biggest failure was one of **belief and image**. He spent, but
 ### In the cities
 There was no national unemployment pay. People queued at **breadlines** and soup kitchens run by charities, or even by gangsters. Those who could not pay the rent were evicted.
 Homeless people built shacks from tin, wood and cardboard. They called these camps **Hoovervilles**, as an insult to the President. There was one in **Central Park** in New York. Newspapers used as covers were “Hoover blankets”.
-**Hobos** travelled around the country on goods trains to look for work. In 1932 there were about 2 million of them.
+**Hobos** travelled around the country on goods trains to look for work. In 1932 there were about 2 million of them†.
 ### In the countryside
-Farm prices collapsed. Around one in twenty farmers had lost their farm by 1932. In the **Dust Bowl**, drought and years of over-farming turned soil into dust. Families from Oklahoma and Arkansas, known as “**Okies**” and “**Arkies**”, went to California to pick fruit for very low pay.
+Farm prices collapsed. Around one in twenty farmers† had lost their farm by 1932. In the **Dust Bowl**, drought and years of over-farming turned soil into dust. Families from Oklahoma and Arkansas, known as “**Okies**” and “**Arkies**”, went to California to pick fruit for very low pay.
 ### Who suffered most?
 | Group | Effect |
 | **Black Americans** | Often the first to be sacked. Their unemployment was about twice as high as that of white workers in many cities |
