@@ -15,7 +15,7 @@ April 1933 | One-day **boycott** of Jewish shops. Jewish civil servants, teacher
 1934 | Jewish people are banned from parks, pools and other public places by local councils. | 3
 Sept 1935 | **Nuremberg Laws.** The Reich Citizenship Law takes away their citizenship. Another law bans marriage between Jewish people and Germans. | 5
 1936 | Less open persecution during the **Berlin Olympics**, to impress visitors. | 4
-1938 | They must register their property. New rules add “Israel” or “Sarah” to their names, and mark their passports with a red J. | 6
+1938 | They must register their property. New rules add “Israel” or “Sara” to their names, and mark their passports with a red J. | 6
 9–10 Nov 1938 | **Kristallnacht**, the Night of Broken Glass. About 7,500 shops and hundreds of synagogues are wrecked, and about 30,000 men are sent to camps. | 8
 1939 | Banned from running a business. In April they lose the right to choose where they live. About half have left Germany. | 8
 >>

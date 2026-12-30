@@ -20,7 +20,7 @@ Some joined only because they were forced | **Mao** became leader
 | Peasants along the route heard about Communist ideas
 >>
 Mao called it “a **manifesto**, a propaganda force and a **seeding-machine**”. He meant that it told the world who they were, and planted ideas in many places.
-~ Historians now doubt some details. The fight at Luding Bridge was probably much smaller than the legend, and the distance may have been under 6,000 miles.
+~ Historians now doubt some details. The fight at Luding Bridge was probably much smaller than the legend, and the distance is disputed. The CCP claimed nearly 8,000 miles, many textbooks say 6,000, and two writers who walked it said under 4,000.
 !!! Judging the Long March
 In the **short term** it was a defeat. In the **long term** it was a turning point. If you say both and explain why, you have a judgement.
 @src m2r-25
@@ -28,7 +28,7 @@ In the **short term** it was a defeat. In the **long term** it was a turning poi
 
 ## japan | The war with Japan | C2.2
 # Why did the GMD and the CCP join forces?
-Japan had taken **Manchuria** in 1931. Chiang said, “The Japanese are a disease of the skin, the Communists are a disease of the **heart**.” So he fought the CCP first, and many people were angry.
+Japan had taken **Manchuria** in 1931. Chiang is reported to have said, “The Japanese are a disease of the skin, the Communists are a disease of the **heart**.” So he fought the CCP first, and many people were angry.
 @chain **Dec 1936** General **Zhang Xueliang** kidnaps Chiang at **Xi’an** > Chiang agrees to stop the civil war > **July 1937** Japan attacks near Beijing > The **Second United Front** is made
 # War, 1937–45
 Japan soon took the main cities in the east. In **December 1937** it captured **Nanjing**, and its soldiers murdered up to **300,000** people. The GMD moved its capital west to **Chongqing**. In all, about 15 to 20 million Chinese people died in the war.

@@ -21,7 +21,7 @@ M. **Judge:** his biggest failure was one of **belief and image**. He spent, but
 @stats
 13 million | people without a job in early 1933
 1 in 4 | workers unemployed
-20,000 | Bonus Marchers in Washington, 1932
+17,000 | ex-soldiers in the Bonus March, 1932. With families and supporters there were about 43,000 people
 42 of 48 | states won by Roosevelt in November 1932
 >>
 ### In the cities
@@ -38,7 +38,7 @@ Farm prices collapsed. Around one in twenty farmers had lost their farm by 1932.
 | **The rich** | Many had to cut back, but most were still comfortable |
 # The Bonus Marchers, summer 1932
 Ex-soldiers from the First World War had been promised a **bonus** in **1945**. They needed it now.
-@chain **June 1932** About 20,000 veterans camp in Washington > Congress **votes against** paying > Most stay in a Hooverville at **Anacostia** > **28 July** General MacArthur uses tanks, cavalry and tear gas > The camp is **burned down**
+@chain **June 1932** About 17,000 veterans, many with families, camp in Washington > Congress **votes against** paying > Most stay in a Hooverville at **Anacostia** > **28 July** General MacArthur uses tanks, cavalry and tear gas > The camp is **burned down**
 People saw photographs of soldiers attacking old soldiers. Hoover had been worried about Communists, but he now looked heartless.
 # The election of November 1932
 | | Hoover | Roosevelt |
@@ -62,7 +62,7 @@ M. **Roosevelt** gave people hope, although his plans were still vague
 - People travelling for work: [[hobos]].
 - Drought area: the [[Dust Bowl]].
 # Bonus Marchers
-- Summer [[1932]], about [[20,000]] veterans.
+- Summer [[1932]], about [[17,000]] veterans.
 - Driven out by [[General MacArthur]] on [[28 July]].
 # Election, 1932
 - Roosevelt won [[42 of 48]] states.

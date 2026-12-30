@@ -5,7 +5,7 @@ The “Home Front” means the lives of people at home during the war.
 ### Four phases
 @steps Life in wartime Germany | How hard life was
 1939–41 | Victories came quickly. **Rationing** of food began in 1939 and clothes were rationed too, but goods came in from conquered countries. Hot water was allowed on only two days a week. | 3
-1941–43 | The invasion of the Soviet Union went wrong. Food eaten per person was down by **25%** by 1941. Soap, shoes and cigarettes were hard to find. | 5
+1941–43 | The invasion of the Soviet Union went wrong. Food eaten per person was down by about **25%** by 1941 (a textbook figure). Soap, shoes and cigarettes were hard to find. | 5
 1943–44 | After defeat at **Stalingrad**, Goebbels called for **total war** (February 1943). Everything had to serve the war. Many shops closed, and women had to register for work. Bombing grew heavier. | 8
 1944–45 | Cities lay in ruins, and refugees fled from the Soviet army. The **Volkssturm** called up men from 16 to 60. Food supplies broke down. | 10
 >>
@@ -59,7 +59,7 @@ Fighting on two fronts after June 1944 | Total war came too late, and Hitler’s
 !!! “The main reason for the weakening of the Third Reich, 1939–45, was the growth of opposition.” How far do you agree?
 M. **For:** the July Plot reached Hitler’s own headquarters
 M. **Against:** opposition was small, divided and always crushed
-M. **Against:** bombing cut aircraft and tank production by about a third. Armies closed in from both sides
+M. **Against:** by one German estimate, about a third fewer aircraft and tanks were built in 1944 than planned. Armies closed in from both sides
 M. **Judge:** opposition **grew because** Germany was losing. It was more a **result** of weakness than a cause.
 @src m1-24
 !!!
@@ -135,7 +135,7 @@ J. Bombing had the **most severe** impact, as it killed people and destroyed cit
 - A judgement using severity, scale or length of time
 # 8 | Two effects of Allied bombing @G5.2
 (q) Explain **two** effects of the Allied bombing campaigns on Germany.
-(a) One effect was damage to industry. American planes attacked factories by day, and aircraft and tank production fell by about a third. Workers also had to be moved to repair damage. As a result, the German army did not get the weapons that it needed.
+(a) One effect was damage to industry. American planes attacked factories by day, and the Germans estimated that they built about a third fewer aircraft and tanks in 1944 than they had planned. Workers also had to be moved to repair damage. As a result, although production still grew until late 1944, the German army did not get all the weapons that it needed.
 (a) Another effect was on civilians. Over 300,000 people were killed and about 20% of housing was destroyed. Because cities such as Hamburg and Dresden were so badly hit, many families fled to the countryside, and by 1943 people were beginning to doubt that Germany would win.
 - One effect on the economy and one on people
 - Accurate figures

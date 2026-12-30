@@ -34,7 +34,7 @@ In **July 1926** Chiang marched north from Guangzhou with about 100,000 men to b
 - Some warlords **changed sides** or were paid.
 By June 1928 the GMD had taken Beijing. The capital moved to **Nanjing**. But many warlords kept their power in return for promising loyalty.
 # The Shanghai Massacres, April 1927
-On **12 April 1927** Chiang turned on the Communists. His troops and the **Green Gang** of criminals killed at least 5,000 people in Shanghai. The killing spread to other cities, and is known as the **White Terror**.
+On **12 April 1927** Chiang turned on the Communists. His troops and the **Green Gang** of criminals killed perhaps 5,000 people or more in Shanghai. Nobody knows the exact number. The killing spread to other cities, and is known as the **White Terror**.
 @web Why Chiang attacked the CCP
 Growing power | The CCP had grown quickly and controlled the unions
 Money | Bankers and factory owners in Shanghai paid him to stop strikes
@@ -47,7 +47,7 @@ The United Front was over. The CCP lost most of its members and had to leave the
 Mao and Zhu De built a base in **Jiangxi**, where they gave land to peasants. Chiang tried to destroy it five times.
 | Campaign | Result |
 | **First to fourth**, 1930–33 | Failed. The Red Army let the enemy come in, then attacked with **guerrilla tactics** |
-| **Fifth**, 1933–34 | About **700,000** troops, advised by the German general von Seeckt, moved slowly and built **blockhouses**. The CCP was surrounded |
+| **Fifth**, 1933–34 | From 500,000 to a million troops (textbooks often say **700,000**), advised by the German general von Seeckt, moved slowly and built **blockhouses**. The CCP was surrounded |
 The fifth campaign forced the Communists to escape on the [Long March](#long-march-learn).
 !!! How to use this in a question on Chiang’s mistakes
 M. He came **close** to destroying the CCP twice, in 1927 and in 1934

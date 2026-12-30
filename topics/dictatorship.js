@@ -36,7 +36,7 @@ Rivals in the Party | Himmler and Göring told Hitler that Röhm was plotting
 Public image | SA violence was upsetting ordinary Germans
 >>
 ### What happened
-SA leaders were called to a meeting at Bad Wiessee. The SS arrested and shot them. Old enemies were killed too, such as the former Chancellor **Schleicher**. The official figure was 77, and at least **85** deaths are known, but the real total may be 200 or more. Hitler told the Reichstag that he had saved Germany, and a law made the murders legal.
+SA leaders were called to a meeting at Bad Wiessee. The SS arrested and shot them. Old enemies were killed too, such as the former Chancellor **Schleicher**. At least **85** deaths are known, but the real total may be 200 or more. Hitler told the Reichstag that he had saved Germany, and a law made the murders legal.
 ### What it changed
 - The **army** was now on Hitler’s side.
 - The **SS**, not the SA, became the main force of terror.

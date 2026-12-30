@@ -11,9 +11,9 @@ By 1935 one worker in five was still unemployed. The Supreme Court had struck do
 ### The WPA in numbers
 @stats
 8.5 million | people employed, 1935–43
-650,000 | miles of road built or repaired
+Over 600,000 | miles of road built or repaired
 125,000 | public buildings
-$41 | average wage for a month
+$52 | average wage for a month, roughly
 >>
 ### Limits
 - **Social Security** left out **farm workers and domestic servants**. That excluded about two-thirds of Black workers. The first monthly pensions were paid only in 1940.

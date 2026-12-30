@@ -165,21 +165,21 @@ Length of the siege in Beijing | **55 days** | It took foreign troops to rescue 
 # Nationalists and Communists, 1921–34 | order
 CCP members in 1921 | About **50** | It started as a tiny group
 CCP members in early 1927 | About **58,000** | Chiang had a reason to be afraid
-Killed in Shanghai, April 1927 | **5,000** or more | The First United Front was destroyed
-Troops in the Fifth Extermination Campaign | About **700,000** | Chiang put the CCP before Japan
+Killed in Shanghai, April 1927 | Perhaps **5,000** or more (estimates vary) | The First United Front was destroyed
+Troops in the Fifth Extermination Campaign | Often given as **700,000**. Estimates run from 500,000 to 1 million | Chiang put the CCP before Japan
 # The Long March | order
 People who set out, Oct 1934 | Over **80,000** | It was a retreat by a large army
 People who arrived, Oct 1935 | About **8,000 to 10,000** | Only about one in ten made it
-Distance claimed by the CCP | About **6,000 miles** | It was used to prove their heroism
+Distance | CCP claim: nearly **8,000 miles**. Many textbooks say **6,000** | It was used to prove their heroism
 # War and Civil War | order
 Killed at Nanjing, 1937–38 | Up to **300,000** | It shows how brutal Japan’s occupation was
 CCP members | **40,000** in 1937, **1.2 million** in 1945 | War with Japan made the CCP strong
-Troops in mid-1946 | GMD **4.3 million**, CCP **1.2 million** | Numbers alone do not explain who won
+Troops in mid-1946 | GMD **4.3 million**, CCP **1.2 million** (textbook figure) | Numbers alone do not explain who won
 American aid to the GMD, 1945–49 | About **$2,000 million** | Chiang wasted a big advantage
 GMD losses at Huai-Hai | About **500,000**, mostly captured | It was the decisive battle
 # Farming under Mao | money
 Peasants who gained land, 1950–52 | About **300 million** | The CCP kept its promise and won support
-Peasants in Mutual Aid Teams by 1952 | About **40%** | Change was gradual at first
+Peasants in Mutual Aid Teams by 1952 | About **40%** (textbook figure) | Change was gradual at first
 Peasant families in collectives by the end of 1956 | Over **90%** | Private farming was finished
 Grain harvest | **200 million** tonnes in 1958, **144 million** in 1960 | The Great Leap ruined farming
 Deaths in the famine, 1959–61 | **30 to 45 million** (some mark schemes say 50) | It was the worst famine in history
@@ -187,10 +187,10 @@ Deaths in the famine, 1959–61 | **30 to 45 million** (some mark schemes say 50
 Steel output | **1.35 million** tonnes in 1952, **5.35 million** in 1957 | The first Five-Year Plan worked for heavy industry
 Coal output | **66 million** tonnes in 1952, **131 million** in 1957 | It almost doubled in five years
 Soviet experts in China in the 1950s | About **10,000** | China depended on Soviet help
-Backyard furnaces, 1958 | About **600,000** | Huge effort was wasted on useless steel
+Backyard furnaces, 1958 | About **600,000** (textbook figure) | Huge effort was wasted on useless steel
 People in communes by the end of 1958 | About **700 million** | Mao could reorganise the whole country in months
 # Society under Mao | people
-Women in the workforce | About **8%** in 1949, **30%** in the 1960s | Women’s lives changed through work
+Women in the workforce | About **8%** in 1949, **30%** in the 1960s (textbook figures) | Women’s lives changed through work
 Punished after the Hundred Flowers | About **500,000** | People learned to stay silent
 Red Guards at the 1966 rallies | About **11 million** | It shows the power of the cult of Mao
 Young people sent to the countryside, 1968–76 | About **16 million** | A generation lost its education

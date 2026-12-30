@@ -22,7 +22,7 @@ events:`
 1927.38 | May 1927 | Lindbergh flies the Atlantic | life | twenties | Newspapers and radio made people hungry for heroes. | Charles Lindbergh flew alone from New York to Paris. | He became one of the first world-famous celebrities.
 1927.64 | 23 Aug 1927 | Sacco and Vanzetti executed | fear | intolerance | All their appeals had failed. | They were sent to the electric chair, although another man had confessed. | There were protests around the world, and the USA looked intolerant.
 * 1927.77 | Oct 1927 | “The Jazz Singer” | life | twenties | Film companies competed for huge audiences. | It was the first successful film with spoken words. | Weekly cinema audiences rose towards 100 million.
-1928.84 | Nov 1928 | Hoover wins the election | boom | depression | The country was rich, and voters thanked the Republicans. | Hoover promised “a chicken in every pot and a car in every garage”. | When the crash came a year later, the promise made him look foolish.
+1928.84 | Nov 1928 | Hoover wins the election | boom | depression | The country was rich, and voters thanked the Republicans. | Republican adverts promised a chicken in every pot and a car in every garage. | When the crash came a year later, the promise made him look foolish.
 * 1929.12 | 14 Feb 1929 | St Valentine’s Day Massacre | fear | morals | Gangs were fighting to control the sale of alcohol in Chicago. | Seven men from Bugs Moran’s gang were shot dead, probably on Capone’s orders. | The public turned against the gangsters, and against Prohibition.
 * 1929.81 | 24 Oct 1929 | Black Thursday | slump | crash | Share prices had risen too high, and investors lost confidence. | Nearly 13 million shares were sold in a day. Bankers bought some to calm things down. | It only worked for a few days.
 * 1929.83 | 29 Oct 1929 | Black Tuesday | slump | crash | Panic spread as people tried to sell before prices fell further. | Over 16 million shares were sold, and prices collapsed. | Investors and banks were ruined, and the Great Depression followed.
@@ -30,7 +30,7 @@ events:`
 1930.9 | Dec 1930 | Banks begin to fail in large numbers | slump | crash | People rushed to take out their savings. | Over 1,300 banks closed in 1930, and more in 1931. | Families lost their savings, and firms could not borrow.
 1931.8 | Oct 1931 | Al Capone convicted | fear | morals | The police could not prove murder, so they looked at his taxes. | He was given 11 years for not paying tax. | The gangs lived on until Prohibition ended.
 * 1932.08 | Jan 1932 | Reconstruction Finance Corporation | slump | depression | Hoover saw that voluntary action had failed. | It was given $2,000 million to lend to banks, railways and businesses. | It saved some firms, but people said that he was helping bankers and not the poor.
-* 1932.57 | 28 July 1932 | Bonus Marchers driven out | slump | depression | About 20,000 ex-soldiers wanted their bonus early. | General MacArthur used tanks, cavalry and tear gas, and burned their camp. | Hoover looked cruel, just before an election.
+* 1932.57 | 28 July 1932 | Bonus Marchers driven out | slump | depression | About 17,000 ex-soldiers, many with their families, wanted their bonus early. | General MacArthur used tanks, cavalry and tear gas, and burned their camp. | Hoover looked cruel, just before an election.
 * 1932.85 | 8 Nov 1932 | Roosevelt wins the election | deal | depression | Voters blamed Hoover for the Depression. | Roosevelt won 42 of the 48 states. | It brought twenty years of Democratic government and the New Deal.
 * 1933.17 | 4 March 1933 | Roosevelt becomes President | deal | new-deal | A quarter of workers had no job, and banks were closing in many states. | He said that “the only thing we have to fear is fear itself”. | The Hundred Days began at once.
 * 1933.19 | 9 March 1933 | Emergency Banking Act | deal | new-deal | People were taking their money out of the banks. | All banks were closed and checked. The sound ones reopened with government support. | Confidence came back, and people returned about $1,000 million.
@@ -101,7 +101,7 @@ extra He ran Louisiana almost like a dictator, but he also built roads, schools 
 1928.4-1932.05 | Governor of Louisiana
 1932.05-1935.7 | Senator, and critic of Roosevelt from 1933
 # Father Charles Coughlin | deal | 1891–1979 | The “radio priest” | opposition
-why He had up to about 40 million listeners. He first supported Roosevelt, and then attacked him.
+why He had up to about 30 million listeners. He first supported Roosevelt, and then attacked him.
 extra He later became openly anti-Jewish, and lost most of his support.
 1926.8-1934.0 | Radio priest, then supporter: “Roosevelt or ruin”
 1934.86-1936.9 | Leader of the National Union for Social Justice
@@ -161,19 +161,19 @@ stats:`
 Cars on the road | About **8 million** in 1920, **23 million** in 1929 | The car led the boom and created other jobs
 Price of a Model T | **$850** in 1908, about **$290** by 1925 | Mass production made goods affordable
 Time to build a Model T | **12½ hours** in 1913, **93 minutes** in 1914 | The assembly line raised output enormously
-Homes with electricity | About **35%** in 1920, **68%** in 1929 | It created a market for new machines
-Radios bought on hire purchase | About **8 in 10** | Credit kept the boom going, and made it fragile
+Homes with electricity | About **35%** in 1920, **68%** in 1929 (textbook figure) | It created a market for new machines
+Radios bought on hire purchase | About **8 in 10** (textbook figure) | Credit kept the boom going, and made it fragile
 Highest rate of income tax | **73%** in 1921, **25%** by 1925 | Republicans left the rich with money to invest
 # Who missed the boom | boom
 Families on under $2,000 a year | About **60%** | Most could not buy much, so demand ran out
-Share of income of the richest 5% | About **a third** | Wealth was very unequal
+Share of income of the richest 5% | About **a third** (textbook figure) | Wealth was very unequal
 Farmers and their families | Over **1 in 5** Americans | A large group had no share in the boom
-Farm income | **$22,000 million** in 1919, **$13,000 million** in 1928 | Farming was in trouble long before 1929
+Farm income | **$22,000 million** in 1919, **$13,000 million** in 1928 (textbook figure) | Farming was in trouble long before 1929
 # Leisure and women | life
 Homes with a radio | **60,000** in 1920, about **10 million** in 1929 | It created a national culture
-Weekly cinema visits | About **40 million** in 1920, **95 million** in 1929 | Leisure became big business
-Women with jobs | About **8.5 million** in 1920, **10.6 million** in 1929 | Work gave more independence, but it was mostly low paid
-Divorces a year | About **100,000** in 1914, **200,000** in 1929 | Women were less willing to stay in bad marriages
+Weekly cinema visits | About **40 million** in 1920, **80 to 95 million** by 1929 (estimates vary) | Leisure became big business
+Women with jobs | About **8.5 million** in 1920, **10.6 million** in 1929 (textbook figure) | Work gave more independence, but it was mostly low paid
+Divorces a year | About **100,000** in 1914, **200,000** in 1929 (textbook figure) | Women were less willing to stay in bad marriages
 Women in the House of Representatives, late 1920s | Fewer than **10** of 435 | The vote did not bring political power
 # Intolerance | fear
 Arrested in the Palmer Raids | At least **6,000**. Over **500** deported | The government itself joined in the Red Scare
@@ -183,8 +183,8 @@ Limit on immigrants, from 1924 | **2%** of those living there in 1890 | The date
 # Prohibition | fear
 Speakeasies in New York by 1929 | Over **30,000** | There were more than the legal bars before
 Prohibition agents | About **1,500** at first, never more than about **3,000** | The law could not be enforced
-Capone’s income | About **$60 million** a year from alcohol | The law made gangsters rich
-Agents sacked for taking bribes and other crimes | About **1 in 12** | Corruption spread
+Capone’s income | An estimated **$60 million** a year from alcohol | The law made gangsters rich
+Prohibition staff sacked by 1930, for bribes and other reasons | About **1 in 11** | Corruption spread
 # The Crash | slump
 Shares sold on 24 October 1929 | Nearly **13 million** | Panic had begun
 Shares sold on 29 October 1929 | Over **16 million** | This was the worst day
@@ -193,18 +193,18 @@ Banks that failed, 1930–33 | About **9,000** | Savings vanished, and firms cou
 # The Depression | slump
 Unemployment | **3%** in 1929, **25%** in 1933 (nearly **13 million**) | It was the worst slump in American history
 Industrial output, 1929–32 | Fell by almost **half** | Factories closed, so more people lost their jobs
-Bonus Marchers, 1932 | About **20,000** | Hoover seemed to turn on his own heroes
+Bonus Marchers, 1932 | About **17,000** ex-soldiers, or **43,000** people with families and supporters | Hoover seemed to turn on his own heroes
 Votes in 1932 | Roosevelt **22.8 million**, Hoover **15.8 million** | Voters rejected Hoover
 # The New Deal | deal
 Money returned to banks, March 1933 | About **$1,000 million** | Roosevelt brought back confidence in days
 People in the CCC, 1933–42 | **2.5 to 3 million** | It gave work, though only for a short time
 People in the WPA, 1935–43 | About **8.5 million** | It was the largest job programme
 Unemployment | **25%** in 1933, **14%** in 1937, **19%** in 1938, **10%** in 1941 | The New Deal helped, but war ended the problem
-Union members | About **3 million** in 1933, **9 million** in 1939 | The Wagner Act gave workers power
-Farms with electricity | About **1 in 10** in 1935, **1 in 3** by 1941 | Rural electrification changed country life
+Union members | About **3 million** in 1933, **9 million** in 1939 (textbook figure) | The Wagner Act gave workers power
+Farms with electricity | About **1 in 10** in 1935, **1 in 3** by 1941 (textbook figure) | Rural electrification changed country life
 # Opposition | deal
 Share Our Wealth clubs, 1935 | **27,000**, claiming **7.5 million** members | Many people wanted Roosevelt to do more
-Coughlin’s listeners | Up to **40 million** | Radio gave critics great power
+Coughlin’s listeners | Up to **30 million** a week | Radio gave critics great power
 States won by Roosevelt in 1936 | **46** of 48 | Opposition was loud but did not beat him
 Senate vote on the Court plan, 1937 | **70 to 20** against | Even Democrats thought that he had gone too far
 `,

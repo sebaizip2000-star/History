@@ -9,8 +9,8 @@ Stresemann was Chancellor for only three months in 1923, but he then stayed on a
 | Step | What it did | Why it helped |
 | **Rentenmark**, Nov 1923 | A new currency, limited in amount and backed by land and industry | People trusted money again, so hyperinflation ended |
 | **Dawes Plan**, 1924 | Lower payments at first, and a loan of **800 million marks** from US banks | Money went into factories. The French left the Ruhr in 1925 |
-| **US loans**, 1924–29 | About **25,000 million marks** in total | Paid for new industry, houses and schools |
-| **Young Plan**, 1929 | Cut reparations from £6,600 million to about £2,000 million, to be paid until 1988 | Lower payments, and foreign troops left the Rhineland early |
+| **US loans**, 1924–29 | About **20,000 million marks** by 1930, counting all loans from abroad | Paid for new industry, houses and schools |
+| **Young Plan**, 1929 | Cut reparations from £6,600 million to a value of about £2,000 million (interest came on top), to be paid until 1988 | Lower payments, and foreign troops left the Rhineland early |
 @chain US banks lend money to Germany > German industry grows > Germany pays reparations to Britain and France > Britain and France repay their war debts to the USA > The USA has money to lend again
 This circle worked well, but it depended on **one country**. If the USA stopped lending, everything stopped.
 ### How strong was the recovery?

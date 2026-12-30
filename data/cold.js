@@ -138,7 +138,7 @@ Hungarians killed | About **2,500 to 3,000**, though older books say 20,000 | Pe
 Hungarians who fled | About **200,000** | People had lost hope of change
 # Berlin, 1958–63 | berlin
 People who left East Germany, 1949–61 | About **3 million** | Communism was failing to keep its own people
-People leaving each day, Aug 1961 | Nearly **2,000** | Khrushchev had to act quickly
+People leaving each day, Aug 1961 | Nearly **2,000** (textbook figure) | Khrushchev had to act quickly
 Killed at the Berlin Wall, 1961–89 | About **140** | The Wall became a symbol of oppression
 # Cuba | world
 Distance from Cuba to the USA | **90 miles** | The USA felt directly threatened
@@ -147,7 +147,7 @@ Length of the Missile Crisis | **13 days**: 16–28 October 1962 | Good decision
 Range of the medium-range missiles | Over **1,000 miles** | Washington could have been hit
 # Czechoslovakia and Détente | east
 Warsaw Pact troops in the invasion, 1968 | Up to **500,000** | The USSR would not allow reform
-Czechs and Slovaks killed | About **100** | People resisted peacefully, unlike in Hungary
+Czechs and Slovaks killed | About **140** | People resisted peacefully, unlike in Hungary
 SALT I limits on land-based missiles | USA **1,054**, USSR **1,618** | It froze numbers rather than cutting them
 American deaths in Vietnam | About **58,000** | The USA needed to reduce its commitments
 `,

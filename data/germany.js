@@ -26,7 +26,7 @@ events:`
 1926.69 | Sept 1926 | Germany joins the League | abroad | recovery | Locarno had shown that Germany could be trusted. | It got a permanent seat on the Council. | Germany was a great power again. Stresemann won the Nobel Peace Prize.
 1928.38 | May 1928 | Nazis win only 12 seats | nazi | early-nazis | The economy was doing well, so extreme parties had little appeal. | They got 2.6% of the vote. | It shows that good organisation was not enough without a crisis.
 1928.65 | Aug 1928 | Kellogg–Briand Pact | abroad | recovery | After Locarno, many countries wanted to rule out another war. | Germany and 61 other states eventually promised not to use war to settle disputes. | It confirmed Germany’s place as an equal, although nothing could enforce it.
-1929.43 | June 1929 | Young Plan | econ | recovery | Germany still found payments hard and wanted foreign troops out. | Reparations were cut to about £2,000 million, to be paid until 1988. | Nationalists campaigned against it, which gave Hitler national publicity.
+1929.43 | June 1929 | Young Plan | econ | recovery | Germany still found payments hard and wanted foreign troops out. | Reparations were cut to a value of about £2,000 million, to be paid until 1988. | Nationalists campaigned against it, which gave Hitler national publicity.
 1929.75 | 3 Oct 1929 | Stresemann dies | gov | recovery | He was ill and exhausted. | Germany lost its most skilled politician. | He was gone just three weeks before the Crash, when he was needed most.
 * 1929.81 | 24–29 Oct 1929 | Wall Street Crash | econ | rise | Share prices in New York collapsed after years of speculation. | US banks called in their loans to Germany. | Firms closed and unemployment climbed to 6 million, so voters turned to extremes.
 1930.24 | March 1930 | Brüning becomes Chancellor | gov | rise | The last coalition with a majority broke up over unemployment benefit. | He raised taxes and cut benefits, using Article 48. | He was called the “hunger chancellor”. Democracy was already fading before Hitler.
@@ -161,18 +161,18 @@ Governments, 1919–23 | **9** in under five years | Proportional representation
 Kapp’s Freikorps, March 1920 | About **5,000** men | A small force could take Berlin because the army would not act
 # Hyperinflation | econ
 Troops sent into the Ruhr, 1923 | About **60,000** | It was a real invasion, which united Germans in anger
-Ruhr’s share of German coal, iron and steel | About **80%** | Losing it wrecked the economy
+Ruhr’s share of German coal, iron and steel | About **80%** (textbook figure) | Losing it wrecked the economy
 Price of a loaf of bread | **1 mark** in 1919, about **250 marks** in Jan 1923, **200,000 million** in Nov 1923 | Money lost all its value within a year
 Marks to one US dollar | **4** in 1914, **4.2 million million** in Nov 1923 | Imports became impossible to pay for
 # Recovery, 1924–29 | econ
 First loan under the Dawes Plan | **800 million marks** | Recovery relied on American money
-Growth in exports, 1925–29 | **40%** | Stresemann’s good relations abroad helped trade
-Young Plan cut in reparations | From **£6,600 million** to about **£2,000 million** | Working with the Allies got results
-Unemployed in 1929 | **1.3 million**, even before the Crash | Recovery was never complete
+Growth in exports, 1925–29 | **40%** (textbook figure) | Stresemann’s good relations abroad helped trade
+Young Plan cut in reparations | From **£6,600 million** to a value of about **£2,000 million**, without interest | Working with the Allies got results
+Unemployed in Sept 1929 | **1.3 million**, even before the Crash | Recovery was never complete
 # The Depression | econ
 Unemployment | **1.3 million** in 1929, **6 million** by 1933 | Mass unemployment destroyed faith in democracy
-Industrial production by 1933 | Down **40%** | Businesses closed, and owners turned to the Nazis too
-Laws made by presidential decree | **5** in 1930, **66** in 1932 | Democracy was dying before Hitler took over
+Industrial production, 1929–32 | Down about **40%** | Businesses closed, and owners turned to the Nazis too
+Laws made by presidential decree | **5** in 1930, **44** in 1931, about **60** in 1932 | Democracy was dying before Hitler took over
 # Nazi support | nazi
 Nazi share of the vote | **2.6%** in 1928, **18.3%** in 1930, **37.3%** in July 1932 | Support followed unemployment
 Nazi seats in the Reichstag | **12** in 1928, **107** in 1930, **230** in July 1932, **196** in Nov 1932 | Hitler’s support was falling when he became Chancellor
@@ -186,17 +186,17 @@ Communists arrested after the Fire | About **4,000** | The Fire removed Hitler�
 Vote for the Enabling Act | **444 to 94** | Democracy was ended legally
 Killed in the Night of the Long Knives | At least **85**, perhaps **200** or more | Hitler was willing to murder his own supporters
 # Control and propaganda | control
-Professors sacked | About **3,000** | Universities had to teach Nazi ideas
-Homes with a radio by 1939 | About **70%** | Propaganda reached people in their own homes
-Newspapers closed in 1935 | About **1,600** | Germans heard only one version of the news
-SS members by 1939 | About **240,000** | Terror grew into a huge organisation
-Pastors who joined the Confessional Church | About **6,000**, with **2,000** left in the Reich Church | Nazi control of the Churches was limited
+University lecturers sacked from 1933 | About **1,200**, or 1 in 10 | Universities had to teach Nazi ideas
+Homes with a radio | **25%** in 1933, **57%** in 1939 | Propaganda reached people in their own homes
+Number of newspapers | About **4,700** in 1933, no more than **1,100** by 1944 | Germans heard only one version of the news
+SS members by 1939 | About **240,000** (textbook figure) | Terror grew into a huge organisation
+Pastors in Niemöller’s Emergency League, end of 1933 | About **6,000**. It led to the Confessional Church | Nazi control of the Churches was limited
 # Women, the young and workers | econ
 Loan for newly married couples | **1,000 marks**, with a quarter cancelled for each child | Women were paid to have children and stay at home
-Women in work | **11.6 million** in 1933, **14.6 million** in 1939 | The Nazis dropped their own policy when they needed workers
+Women in work | **11.6 million** in 1933, **14.6 million** in 1939 (textbook figures) | The Nazis dropped their own policy when they needed workers
 Hitler Youth members | **2.3 million** in 1933, over **7 million** in 1939 | The Nazis reached most of the young
-Unemployment rate | **25.9%** in 1933, **7.4%** in 1936 | The Nazis looked successful, though some of the figures were hidden
-Size of the army | **100,000** in 1933, **1.4 million** in 1939 | Rearmament created jobs
+Unemployment rate | **25.9%** in 1933, **7.4%** in 1936 (textbook figure) | The Nazis looked successful, though some of the figures were hidden
+Size of the army | **100,000** in 1933, **1.4 million** in 1939 (textbook figure) | Rearmament created jobs
 # Persecution | control
 Jewish people in Germany, 1933 | About **500,000**, under **1%** of the population | They were blamed for problems that they could not have caused
 Kristallnacht, 1938 | **7,500** shops wrecked, about **30,000** men sent to camps, a fine of **1,000 million marks** | Persecution moved from laws to violence
@@ -204,10 +204,10 @@ Jewish people who had left by 1939 | About **half** | Many saw how serious the t
 Shot by the Einsatzgruppen and their helpers | Well over **1 million** | Mass murder began before the death camps
 Jewish people murdered in the Holocaust | About **6 million** | It was the result of nine years of rising persecution
 # The Home Front | abroad
-Fall in food eaten per person by 1941 | **25%** | Rationing affected every family, not only the cities
+Fall in food eaten per person by 1941 | **25%** (textbook figure) | Rationing affected every family, not only the cities
 Germans killed by bombing | Over **300,000**, with **800,000** wounded | Bombing brought the war into people’s homes
 Housing destroyed by bombing | About **20%** | Millions became homeless
-Aircraft and tank production | Lost about **a third** to bombing | Bombing weakened the war effort as well as morale
+Aircraft and tanks built in 1944 | About **a third** fewer than planned (textbook figure) | Bombing held back the war effort, although production still grew until late 1944
 Executed after the July Bomb Plot | Around **5,000** | Opposition was brave but was crushed
 `,
 terms:`

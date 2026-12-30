@@ -36,7 +36,7 @@ The President balanced the power of the Reichstag | It was linked with defeat an
 >>
 ### Why the two weaknesses mattered
 - **Proportional representation.** No party ever won more than half of the seats. There were **nine governments between 1919 and 1923**, so nobody stayed long enough to solve problems.
-- **Article 48.** It was meant for emergencies. Ebert used it to save the Republic in 1923. After 1930, Hindenburg used it to **bypass** the Reichstag. Only 5 laws were made this way in 1930, but **66** in 1932.
+- **Article 48.** It was meant for emergencies. Ebert used it to save the Republic in 1923. After 1930, Hindenburg used it to **bypass** the Reichstag. Only 5 laws were made this way in 1930, but about **60** in 1932.
 !!! Use it in an essay
 “Constitutional weakness” is a strong **third factor** in essays on Weimar’s problems or on Hitler’s rise. Say that it did not cause the crises, but it made it **harder for governments to deal with them**.
 @src m1-25 m1r-25
@@ -53,7 +53,7 @@ The President balanced the power of the Reichstag | It was linked with defeat an
 - Strengths: [[votes for all over 20]], [[a bill of rights]], [[fair share of seats]].
 - Weakness 1: proportional representation led to [[weak coalitions]]. There were [[nine]] governments in 1919–23.
 - Weakness 2: [[Article 48]] let the President [[rule by decree]].
-- Laws by decree: [[5]] in 1930, [[66]] in 1932.
+- Laws by decree: [[5]] in 1930, about [[60]] in 1932.
 `,quiz:`
 ? What event set off the German Revolution? @G1.1
 = A mutiny by sailors at Kiel

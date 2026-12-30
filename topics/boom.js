@@ -30,7 +30,7 @@ The Presidents were all Republicans: **Harding** (1921–23), **Coolidge** (1923
 In 1913 **Henry Ford** brought in the moving **assembly line** at his factory in Detroit. The car moved along, and each worker did one small job. Everything was the same, so everything was quick and cheap.
 @bars The falling price of a Model T | dollars
 1908 | 850 | $850
-1914 | 490 | $490
+1914 | 440 | $440
 1925 | 290 | $290
 > **In an essay:** the price fell by about two-thirds while wages rose. That is why the car spread so fast. By 1929 there were about 23 million cars, or one for every five Americans.
 >>

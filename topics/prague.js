@@ -19,7 +19,7 @@ A weak response expected | The USA was stuck in Vietnam
 
 ## doctrine | Invasion and Doctrine | W4.7
 # The invasion, 20–21 August 1968
-Up to **500,000** troops from the USSR and other Warsaw Pact countries crossed the border. The government told people **not to fight**. Instead they argued with the soldiers, sat in front of tanks and took down road signs to confuse them. About **100** were killed. Dubček was arrested, taken to Moscow and forced to reverse his reforms. In April 1969 **Gustáv Husák** replaced him.
+Up to **500,000** troops from the USSR and other Warsaw Pact countries crossed the border. The government told people **not to fight**. Instead they argued with the soldiers, sat in front of tanks and took down road signs to confuse them. About **140** were killed. Dubček was arrested, taken to Moscow and forced to reverse his reforms. In April 1969 **Gustáv Husák** replaced him.
 ### The Brezhnev Doctrine, November 1968
 Brezhnev said that a threat to Communism in **one** country was a threat to **all**, so the USSR had a right to step in. In effect, satellite states could never leave or make big changes.
 ### Reactions
@@ -33,7 +33,7 @@ Brezhnev said that a threat to Communism in **one** country was a threat to **al
 | Leader | Nagy | Dubček |
 | Aim | To **leave** the Warsaw Pact | Reform **inside** it |
 | Resistance | Armed fighting | Mostly peaceful |
-| Killed | About 2,500 to 3,000 | About 100 |
+| Killed | About 2,500 to 3,000 | About 140 |
 | Leader’s fate | Executed | Demoted |
 | Western help | None | None |
 !!! How to answer: “Explain two effects of the invasion of Czechoslovakia”
@@ -49,7 +49,7 @@ M. You could also say that it **delayed Détente** for a short time, but did not
 - He promised to [[stay in the Warsaw Pact]].
 # Invasion
 - Date: [[20–21 August 1968]], with up to [[500,000]] troops.
-- Resistance was mostly [[peaceful]]. About [[100]] were killed.
+- Resistance was mostly [[peaceful]]. About [[140]] were killed.
 - Dubček was replaced by [[Husák]].
 # Impact
 - [[Brezhnev Doctrine]]: the USSR could step in to protect Communism.

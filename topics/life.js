@@ -53,7 +53,7 @@ Not completely. **Invisible unemployment** means people without real jobs who we
 - opponents in **concentration camps**
 ### Were workers better off?
 @versus Better off | Worse off
-They had jobs | Hours rose from about 43 a week in 1933 to about 49 in 1939
+They had jobs | Hours rose from about 43 a week in 1933 to about 47 in 1939
 10 million took a KdF holiday in 1938 | No unions and no right to strike
 Beauty of Labour gave canteens and better lighting | Food prices rose, so wages did not buy much more
 Could save for a Volkswagen | Nobody who saved ever got one before the war

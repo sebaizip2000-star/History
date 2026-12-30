@@ -12,11 +12,11 @@ Social Democrats | 153 | 143 | 133 | 121 | 120
 >>
 ### The effect on people
 - **Workers** lost their jobs. By 1933 around **6 million** people, about one worker in three, had no work.
-- **Business owners** saw industrial production fall by **40%**, and feared Communism.
+- **Business owners** saw industrial production fall by about **40%** by 1932, and feared Communism.
 - **Farmers** were already poor, and prices fell further.
 - **Savers** rushed to take out cash, and several big banks failed in 1931.
 ### The effect on politics
-**Heinrich Brüning** became Chancellor in March 1930. He raised taxes and cut benefits, because he was afraid of hyperinflation returning. People called him the **hunger chancellor**. No majority would vote for his plans, so President Hindenburg passed them using Article 48. Decrees rose from 5 in 1930 to **66** in 1932. Democracy had already stopped working properly.
+**Heinrich Brüning** became Chancellor in March 1930. He raised taxes and cut benefits, because he was afraid of hyperinflation returning. People called him the **hunger chancellor**. No majority would vote for his plans, so President Hindenburg passed them using Article 48. Decrees rose from 5 in 1930 to about **60** in 1932. Democracy had already stopped working properly.
 !!! How to answer: “The most significant impact of the Depression was economic difficulties”
 M. **For:** 6 million unemployed, production down 40%, banks failing
 M. **Against:** the collapse of coalitions and rule by decree
@@ -52,7 +52,7 @@ July 1932 | The Nazis win **230 seats** and are the largest party. Hitler demand
 Nov 1932 | A new election. The Nazis **drop to 196 seats** and are short of money. Papen still has no majority.
 Dec 1932 | **Schleicher** becomes Chancellor, but he cannot get support either.
 Jan 1933 | Papen wants revenge on Schleicher. He makes a deal: **Hitler as Chancellor, Papen as Vice-Chancellor**, with only two other Nazis in the cabinet.
-30 Jan 1933 | Hindenburg agrees. Papen boasts, “In two months we’ll have pushed Hitler so far into a corner that he’ll squeak.”
+30 Jan 1933 | Hindenburg agrees. Papen is sure that he can control him. He tells a friend, “We’ve hired him.”
 >>
 ### Why did Hindenburg agree?
 He feared a **Communist** rising. Business leaders and landowners pressed him. And Papen promised that Hitler could be **controlled**.
@@ -73,7 +73,7 @@ The Depression explains why the Nazis had **votes**. It does not explain why Hit
 - Unemployment: [[1.3 million]] in 1929 to [[6 million]] by 1933.
 - Industrial production: down [[40%]].
 - Brüning, the “[[hunger chancellor]]”, [[raised taxes and cut benefits]].
-- Decrees: [[5]] in 1930, [[66]] in 1932.
+- Decrees: [[5]] in 1930, about [[60]] in 1932.
 # Nazi support
 - Slogan: “[[Work and Bread]]”.
 - Seats: [[12]] in 1928, [[107]] in 1930, [[230]] in July 1932, [[196]] in Nov 1932.
@@ -132,7 +132,7 @@ The Depression explains why the Nazis had **votes**. It does not explain why Hit
 * support for the Nazis; unemployment
 + Support for the Nazis | for | The vote rose from 2.6% in 1928 to 37.3% in July 1932. “Work and Bread” spoke directly to people without jobs.
 + Unemployment | against | It rose from 1.3 million to 6 million. It affected the most people directly, and it caused the change in voting.
-+ The collapse of democracy (own point) | against | Brüning’s coalition fell and laws were made by decree: 5 in 1930, 66 in 1932. This gave a few men the power to appoint Hitler.
++ The collapse of democracy (own point) | against | Brüning’s coalition fell and laws were made by decree: 5 in 1930, about 60 in 1932. This gave a few men the power to appoint Hitler.
 + Support for the Communists (own point) | against | They rose from 54 to 100 seats, which pushed business owners towards Hitler.
 J. Unemployment was the most **widespread** effect, but growing Nazi support was the most **significant**, because it led to the end of democracy and a dictatorship that lasted twelve years.
 (a) Increased support for the Nazis was the most significant impact, because its results lasted longest. In 1928, when the economy was healthy, the Nazis won only 12 seats. By July 1932, with unemployment close to 6 million, they had 230 and were the largest party. The link is clear: people who had lost their jobs stopped trusting the parties that ran the Republic, and the promise of “Work and Bread” gave them hope. Unemployment fell quickly after 1933, but the dictatorship that Nazi support made possible lasted until 1945.
@@ -157,7 +157,7 @@ J. The scheming decided **when and how** Hitler took power. But he was worth mak
 # 8 | Two effects on the Weimar Republic @G3.4
 (q) Explain **two** effects of the Great Depression on Germany, 1929–33.
 (a) One effect was mass unemployment. American banks called in their loans after the Crash, so firms could not pay their workers. Unemployment rose from 1.3 million in 1929 to about 6 million by 1933, and industrial production fell by 40%. This left millions of families in poverty.
-(a) A second effect was that governments stopped working through the Reichstag. Parties could not agree on cutting benefits, so Brüning’s coalition lost its majority in 1930. As a result, Hindenburg used Article 48 to pass laws, rising from 5 decrees in 1930 to 66 in 1932. This weakened democracy before Hitler came to power.
+(a) A second effect was that governments stopped working through the Reichstag. Parties could not agree on cutting benefits, so Brüning’s coalition lost its majority in 1930. As a result, Hindenburg used Article 48 to pass laws, rising from 5 decrees in 1930 to about 60 in 1932. This weakened democracy before Hitler came to power.
 - One economic effect and one political effect
 - Accurate figures
 - “Because” and “as a result”

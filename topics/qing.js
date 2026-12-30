@@ -9,7 +9,7 @@ Hunger | Floods and drought in Shandong left people desperate
 Jobs | Railways and steamboats put carriers and boatmen out of work
 Weak government | The Qing had lost a war with Japan in 1895
 >>
-The **Boxers** (the “Righteous and Harmonious Fists”) believed that their exercises made them safe from bullets. They killed over 200 missionaries and thousands of Chinese Christians.
+The **Boxers** (the “Righteous and Harmonious Fists”) believed that their exercises made them safe from bullets. They killed about 200 missionaries and about 30,000 Chinese Christians.
 @chain **June 1900** Boxers surround the foreign embassies in Beijing > Cixi **supports them** and declares war > After **55 days** an army from eight nations breaks through > **Sept 1901** China signs the **Boxer Protocol**
 ### What it led to
 - The **Boxer Protocol** made China pay 450 million taels of silver over 39 years.

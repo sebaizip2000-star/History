@@ -20,7 +20,7 @@ M. **Judge:** he lost the **battle** in Congress, but got what he **needed**.
 ## right | Republicans and business | U5.2
 # “He goes too far”
 @web What Republicans and business disliked
-Cost | Taxes went up for the rich, to 75% on the very highest incomes
+Cost | Taxes went up for the rich, to 79% on the very highest incomes
 Rules | NRA codes and unions limited what bosses could do
 Power | The federal government was growing too strong, and state rights were ignored
 Values | Handouts would destroy rugged individualism
@@ -35,7 +35,7 @@ Rich businessmen, including the **du Pont** family, set up the **American Libert
 | | Huey Long | Father Coughlin | Dr Townsend |
 | **Who?** | Senator and former Governor of Louisiana | A Catholic priest with a radio show | A retired doctor in California |
 | **Plan** | “**Share Our Wealth**”: put a limit on huge fortunes, and give every family $5,000 | **National Union for Social Justice**: control the banks and pay fair wages | $200 a month for everyone over 60, who had to spend it |
-| **Support** | 27,000 clubs, claiming 7.5 million members | Up to 40 million listeners, and over 7 million members claimed | Millions of older people |
+| **Support** | 27,000 clubs, claiming 7.5 million members | Up to 30 million listeners, and over 7 million members claimed | Millions of older people |
 | **What happened?** | Shot in September **1935** | Backed a new party in 1936, which won only 2% of the vote. Later openly anti-Jewish | Lost support after Social Security |
 Coughlin’s story is a good example of **change**. In 1932–33 he said, “**Roosevelt or ruin**”. By 1934 he had turned against him, because Roosevelt had not taken control of the banks.
 ### How much did they matter?
@@ -136,10 +136,10 @@ The New Deal was opposed by the rich. They hated paying for it, and they hated t
 + Source A supports the extract | for | A businessman complains that Roosevelt “takes from those who work” and is a “dictator”.
 + Your knowledge supports it | for | The Liberty League (1934) was paid for by families such as the du Ponts. In 1936 Roosevelt won 46 of 48 states.
 + Source B challenges it | against | A poor voter has turned against him, because “we still have nothing”.
-+ Your knowledge challenges it | against | Long claimed 7.5 million members, and Coughlin had up to 40 million listeners. The Supreme Court objected on legal grounds.
++ Your knowledge challenges it | against | Long claimed 7.5 million members, and Coughlin had up to 30 million listeners. The Supreme Court objected on legal grounds.
 J. The rich were the most **constant** opponents. But the extract is wrong to leave out those who wanted **more**, and the Supreme Court, which did the most damage.
 (a) Source A supports the extract well. The speaker is at a businessmen’s dinner, and is angry that Roosevelt tells an employer “what to pay, whom to hire”. This was the view of the Liberty League, set up in 1934 with money from the du Pont family. The extract is also right that most poorer Americans supported Roosevelt, because he won 46 of the 48 states in 1936.
-(a) Source B, though, shows opposition from the other side. The writer is poor and once “would have died for him”, but now feels that Roosevelt is “afraid” of the bankers. This was common. Huey Long’s clubs claimed about 7.5 million members, and Father Coughlin had up to 40 million listeners. The Supreme Court was different again. It ended the NRA and the AAA because it said that they broke the Constitution, not because the judges were rich. So I agree only partly. The rich were loud, but the extract ignores the critics who thought that Roosevelt had done too little.
+(a) Source B, though, shows opposition from the other side. The writer is poor and once “would have died for him”, but now feels that Roosevelt is “afraid” of the bankers. This was common. Huey Long’s clubs claimed about 7.5 million members, and Father Coughlin had up to 30 million listeners. The Supreme Court was different again. It ended the NRA and the AAA because it said that they broke the Constitution, not because the judges were rich. So I agree only partly. The rich were loud, but the extract ignores the critics who thought that Roosevelt had done too little.
 - **Two directions** of opposition: too much and too little
 - The Supreme Court as a separate case
 - Names and figures for each group

@@ -4,7 +4,7 @@ topic('twenties',{lead:'Jazz, cinema, cars and flappers: what changed in everyda
 People had shorter working hours, higher wages and new inventions. So for the first time, leisure became a mass industry.
 @stats
 10 million | homes with a radio by 1929. In 1920 there were only about 60,000
-95 million | visits to the cinema each week by 1929
+80–95 million | visits to the cinema each week by 1929
 23 million | cars on the road by 1929
 60 | home runs hit by Babe Ruth in 1927
 >>
@@ -20,7 +20,7 @@ People had shorter working hours, higher wages and new inventions. So for the fi
 - It made **money**. Films, radio and cars were major industries.
 - It caused **arguments**. Churches and older people blamed films and jazz for bad morals. From 1930 the film industry had its own rules on sex and crime, called the **Hays Code**.
 !!! How to answer: features of leisure
-M. Feature: **cinema was very popular**. Detail: about 95 million visits a week by 1929
+M. Feature: **cinema was very popular**. Detail: 80 to 95 million visits a week by 1929
 M. Feature: **radio spread quickly**. Detail: 10 million homes by 1929, many paid for in instalments
 @src m2r-25
 !!!
@@ -51,7 +51,7 @@ Use the word **which**. Change depended on **which** women you mean: young and i
 `,recap:`
 # Leisure
 - First “talkie”: [[The Jazz Singer, 1927]].
-- Cinema visits by 1929: [[95 million]] a week.
+- Cinema visits by 1929: [[80 to 95 million]] a week.
 - Homes with a radio by 1929: [[10 million]].
 - Jazz stars: [[Louis Armstrong, Duke Ellington]].
 - Baseball hero: [[Babe Ruth]].
